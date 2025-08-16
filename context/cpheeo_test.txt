@@ -1,0 +1,882 @@
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES 5.1 GENERAL
+5.1 GENERAL
+Sewage is 99 % water carrying domestic wastes originating in kitchen, bathing, laundry, urine and night soil. A portion of these goes into solution. The remaining goes into colloidal or suspended stages. It also contains salts used in cooking, sweat, bathing, laundry and urine. It also contains waterborne pathogenic organisms from the night soil of already infected persons. The concentrations are mentioned in Table 5.1
+Table 5.1 Contribution of human wastes in grams per capita per day
+Parameters Range 1 | Biochemical oxygen demand, BOD 45-54 2 | Chemical oxygen demand, COD 1.6-1.9 times BOD 3 | Total organic carbon, TOC 0.6-1.0 times BOD 4 | Total solids, TS 170-220 5 | Suspended solids, SS 70-145 6 | Grit (inorganic,0.2 mm and above) 5-15 Grease 10-30 Alkalinity as calcium carbonate (CaCO;) 20-30 3 Chlorides 4-8 10 | Total nitrogen N 6-12 Organic nitrogen ~0.4 total N 12 | Free ammonia ~0.6 total N 13 | Nitrate ~0.0-0.5 total N 14 | Total phosphorus ~0.6-4.5 15 | Organic phosphorus ~0.3 total P 16 | Inorganic(ortho- and poly-phosphates) ~0.7 total P Potassium(as potassium oxide K20) 2.0-6.0 Microorganisms in 100 ml of sewage 18 | Total bacteria 10°-10" | 22 | Protozoan cysts Up to 10° | 19 | Coliforms | 10°10 | 23 | Helminthiceggs | Up to 10° 20 | Faecal streptococci | 10°-10° 24 | Virus (plaque forming units) | 107-104 21 | Salmonella | 10'-10* | | |
+Typhosa
+Source: Arceivala, 2000
+Note:
+1. The wastewater from toilets is usually referred to as black water and the rest of the wastewater from all other activities is referred to as grey water.
+2. As already cited in chapter 1, about 12.6 % of population are still not having toilets and practice open defecation. Their grey water somehow gets into sewers by way of open drains discharging into sewers.
+3. Thus, the BOD of raw sewage has to be foreseen realistically because this dictates the cost of the STP almost pro-rata. continued in next page
+
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.3.1.1 Activated Sludge Process
+There are two variations of this process namely,
+(a) the conventional process for removal of BOD and SS alone and
+(b) additionally incorporation of biological nitrification & denitrification for removal of nitrogen in the same process.
+Within the conventional process, there are other variations as in Figure 5.6. In the case of very small STPs bleeding excess sludge will be a hydraulic challenge and hence mixed liquor can be wasted intermittently.
+The conventional system represents the early development of the ASP which is more than 100 years old. (See Box No. 5.1 page 5-219, about Edward Ardern & William T. Lockett, the inventors)
+Over the years, several modifications to the conventional system have been developed to meet specific treatment objectives. In step aeration, settled sewage is introduced at several points along the tank length which produces a uniform oxygen demand throughout.
+In tapered aeration, air supply is tapered to match the needs from the deeding point of sewage to its exit from the aeration tank.
+Contact stabilization provides for reaeration of return activated sludge from the final clarifier, which allows a smaller aeration or contact tank.
+While conventional system maintains a plug flow hydraulic regime, completely mixed process aims at instantaneous mixing of the influent waste and return sludge with the-entire contents of the aeration tank.
+The extended aeration process employs low organic loading, long aeration time, high mixed liquor suspended solids (MLSS) concentration and low F/M. Because of long detention in the aeration tank / oxidation ditch, the MLSS undergo considerable endogenous respiration and get well stabilized and in these cases, the excess sludge does not require separate digestion and it can be directly dried on sand beds or dewatered in equipments. In addition, the excess sludge production is minimum in this case. The conventional system, the complete mix and the extended aeration have found wider acceptance.
+5.3.1.2 Fixed Media System
+The primary sedimentation is a pre-requirement in these applications. These are the older trickling filters with stone media and now use synthetic media such as inclined corrugated media placed in cube sized packs and the inclinations changed to opposite directions in successive layers.
+The applied sewage is distributed from the top of the media pack by a stationary or hydraulically driven reverse jet arms on opposite radii or rotated by a mechanical drive. This arrangement is needed to apply the sewage on the entire plan area uniformly. This sets up a hydraulic draft and allows the lighter gases of metabolism to escape upwards and fresh air to rush in at the bottom through open ports on the side walls at the floor.
+5-10
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+AERATION TANK SETTLING TANK RETURN SLUDGE EXCESS SLUDGE INFLUENT EFFLUENT EXCESS SLUDGE
+FIG.(a): CONVENTIONAL ACTIVATED SLUDGE
+INFLUENT
+EXCESS SLUDGE AERATION TANK EFFLUENT SETTLING TANK RETURN SLUDGE EXCESS SLUDGE
+FIG.(b): STEP AERATION
+EXCESS SLUDGE TO NEXT STAGE INFLUENT CONTACT AERATION SETTLING TANK RETURN SLUDGE EXCESS SLUDGE
+FIG.(c): CONTACT STABILIZATION
+INFLUENT SETTLING TANK EFFLUENT AERATION TANK p | |
+RETURN SLUDGE
+EXCESS SLUDGE
+FIG.(d): COMPLETE MIX PLANT
+INFLUENT SETTLING TANK RETURN SLUDGE
+EXCESS SLUDGE
+FIG.(e): OXIDATION DITCH
+Source: CPHEEO, 1993
+Figure 5.6 Schematic diagrams of activated sludge treatment with different modifications
+5-11
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The organisms grow as a film on the fixed media and bring about the metabolism as the sewage passes over them as a film. In due course of time, the thickness of the film increases. This results in the film shearing away from the media which is called sloughing. This is carried away to secondary settling tanks. Recirculation of the settled sewage is sometimes practiced to the inlet of the reactor. This helps to return the enzymes released by the microbes back to the reactor for solubilizing the sewage organic matter. The media should be only made of virgin material like HDPE, PVC. The fixed film media system is in Figure 5.7.
+Dome (optional)
+Hydraulic or Protective motorized distributor surface grating Vertical flow media Blower (optional) Influent supports Recycle
+Figure 5.7 Fixed film synthetic media filters
+5.3.1.3 Moving Media Systems
+These involve the synthetic small sized media, which are fluidized in the reactor by artificial air supply by compressed air released at the floor of the reactor. This brings about the circulatory movement of these media into the tank contents. The trade names are Fluidized Aerobic reactor (FAB), Moving Bed Biological reactor (MBBR) as also Fluidized Anaerobic reactor and their operational principle is illustrated in Figure 5.8.
+The microbial film that develops over the surface of the fluidized media permits the metabolism. Secondary settling is needed in the case of FAB and MBBR. In the case of FAB, additional further treatment may also be necessary.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+EFFLUENT INFLUENT Return Sludge
+Figure 5.8 Fluidized aerobic bed reactor showing the media in motion
+5.3.2 Anaerobic Treatment Systems
+The following treatment processes fall under the classification of anaerobic treatment.
+a) Up flow Anaerobic Sludge Blanket - UASB
+b) Anaerobic filter - AF
+c) Anaerobic fluidized bed
+These are mainly needed in case where bio-methanation is possible to recover the energy. Instances are the Up Flow Anaerobic Reactor and sludge digesters and the schematic of these are shown in Figure 5.9, Figure 5.10, and Figure 5.11. The principle of anaerobic treatment is already shown in Figure 5.2.
+Gas/liquid/solid separator Influent | Effluent Carrier Biofilm Recycle Distributor
+Figure 5.9 Fluidized anaerobic bed reactor showing the media in motion
+5-13
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Sludge blanket zone { Gasjliquid/solid separator Overflow Distributor Influent >
+Figure 5.10 Up flow anaerobic sludge blanket reactor
+Biogas
+Figure 5.11 Anaerobic sludge digester mixing with generated biogas
+5.3.3 Facultative Treatment Processes
+The following treatment processes fall under the classification of facultative treatment.
+a) Aerated lagoon - AL
+b) Waste stabilization pond - WSP
+c) Eco Bio Block - EBB
+5.3.4 Performance Efficiency of Conventional Treatment Processes
+The performance efficiency of the conventional treatment processes are in Table 5.5.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Table 5.5 General Treatment Efficiencies of Conventional Treatment Processes
+Percentage Reduction Process Total otal ss BOD Coliform 1 Primary treatment (sedimentation) 45-60 30-45 40-60 2 Secondary treatment (i) Activated sludge plants 85-90 85-95 90-96 (ii) Stabilisation ponds (single cell) 80-90 90-95 90-95 (iii) Stabilization ponds (two cells) 90-95 95-97 95-98
+Source: CPHEEO, 1993
+5.3.5 STP Land Area
+In recent times, population densities have increased in ULBs. Even public lands are being encroached upon and these become difficult to vacate. Thus getting open vast land areas for setting up STPs is a problem.
+Moreover, because of densification, even if open lands are available, the population is very close to these lands and they object to the STPs nearby. Thus, the STPs have to be planned to occupy lesser areas than the STPs of olden days.
+This has brought in the concept of multi-tier STPs where the primary clarifier can be at the topmost floor with aeration tank below it and secondary clarifier at the bottom floor. It is also possible to construct multi-tier STPs like the SBR based STP in Bangkok as in Figure 5.81 (later on in this chapter) whereby land area can be reduced. Similarly, MBR also results in lower area because of higher MLSS concentration and reduced volume of aeration tanks permitting vertical arrangement of tanks one over the other.
+An important engineering requirement in such cases is the need to ensure headroom of 4.5 m in between the top of sidewall of the bottom tank and the roof of the upper tank. This is because of the fact that these locations come under industry classification and electrical utilities are involved.
+The recurring cost of additional pumping of all the raw sewage over the entire increased height has to be considered in such cases.
+There are also similar STPs in Japan (Figure 5.12 and Figure 5.13) which have been built conserving space. These types of facilities have a complicated structure compared to the conventional facilities. Therefore, while making decision on adopting these facilities, the difficulty in O&M of these facilities has also to be well considered.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Movable outlet weir Inlet pipe Chiorination damper Sludge scraper Aggregate outlet pipe Baffle board
+Source: JSWA, 2009
+Figure 5.12 Example of secondary clarifier built in 3 layers (Hirano STP, Osaka, Japan)
+Retum sludge channel Inlet channe!_ \ Sludge withdrawal telescopic gate Sludge hopper 7 ii —. Distribution chamber lorination damper Pipe gallery
+Source: JSWA, 2009
+Figure 5.13 Example of reaction tank and secondary clarifier in layers (Imafuku, Osaka, Japan)
+5.3.5.1. STP Land Area for different technologies
+The STP land area required for various treatment technologies are shown in Figure 5.14. It can be observed that excluding WSP the land area is in the range of 0.2 to 1.0 hectare per MLD for STP as per the technology adopted keeping in view the size of the town / area.
+The minimum foot print will also be an important factor in evaluating the treatment technology. This is because in the case of Koyambedu 125 MLD STP at Chennai for the CMWSSB, the cost of the land based on official rates exceeded the cost of the STP itself. This was because the location of the STP site is in the prime hub of metropolitan transport, metro rail, wholesale vegetable market, long distance bus station, etc. This however may not be the case everywhere. Hence, the decision on relative costing of savings in land area is best left to the concerned ULB’s depending on the nature of the site and its potential uses.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Category | e@ WSP (Unlined) Wi wsp (Lined) he Vv TF (Gravel, Slow $ Category II ‘ — —@o— ASP UASB + FAL + FPU > On UASB + ASP BIOFOR ASP BIOFOR F FAB MBBR SBR / CTECH SAFF 0 2000 4000 6000 20000 25000 30000 ZStOrdx Treatment Plant Footprint, m? / MLD STPs Producing Recyclable Quality Her @ ASP +C-F + RSF/DMF Category III & TF (Gravel, High Rate) @ TF (Plastic Media) FAL @ sSBR+ CF +RSF/DMF Category IV A vas + FPU
+Rate)
+Source: NRCD, MoEF, 2009
+Figure 5.14 STP Land Area required for various treatment technologies
+Considering the foregoing, the energy cost, operating cost and capital cost will be the determining factors in DPR’s while looking into the technologies. The land cost is to be kept out at the DPR stage.
+5.3.6 Arrangement of Treatment Units in STP
+The preferred arrangement will have the following guidelines
+* The civil construction of units can be integrated by common walls especially sewage holding structures
+* This can be either rectangular or square tanks touching each other or circular tanks inscribed concentrically.
+* This will economize on costs of piping because sewage can be conveyed by channels through all such units.
+* Stop gates operated by hand wheels on a rack and pinion method can replace costly buried valves and avoid the difficulty of O&M of such buried valves.
+An illustration of one such construction is the biological STP at the Indira Gandhi International Airport terminal T3 as illustrated in Figure 5.15.
+5-17
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+( ( ( | nt pipeline ludge pipeline F.G.L. | VEN —f FL. Anoxic Aeration Settling Aeration Tank Tanks Tank Tanks
+Return Sludge Raw Sewage Internal Return Clarifier Overflow Sludge Drawal
+Source: Indira Gandhi International Aiport, Delhi
+Figure 5.15 An illustration of a nitrification-denitrification bioreactor in India
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+* The anoxic tank, aeration tank and clarifier are all arranged in a single civil structure for the 17.5 MLD STP designed with two parallel modules. Photographic views in construction and in O&M are shown in Figure 5.16
+
+Source:Indira Gandhi International Airport, Delhi
+Figure 5.16 Left is the bioreactor during construction; Right is the bioreactor after commissioning showing the rich MLSS culture in the annular plug flow reactor
+5.3.7 Control of Hydrogen Sulphide Odour
+Whichever be the sewage treatment process that is used, care should be taken to avoid unnecessary stagnation of raw sewage or sludge. At the same time, there are the following locations from which the odour of Hydrogen Sulphide can arise.
+a) Sewers that are choked and not flowing,
+b) Sewage pumping station sumps where sewage is not pumped out then and there,
+c) Primary clarifiers, sludge thickeners, digesters and sludge drying beds in STPs.
+The standardizing of technologies for odour control in such locations is yet to be validated. This is due to the factual position that until now, the SPS and STP are located fairly away from the habitations. However, of late with increasing urbanization and densification of land use, the locations of these are almost coming up in the midst of urban living. Hence, it becomes necessary to institute odour control measures in sewerage and sewage treatment systems.
+In sewers, keeping the sewage elevation below the crown of the gravity sewers will enable outside air to be drawn and it will rise through the sewers at the rising gradient and thus avoid build up of the foul odours.
+In SPS, covering the raw sewage sump is not advised because the submersible pump sets have to raised and lowered for maintenance. The suction of the sewage by the pumps enables the inward flow of the air and this helps in avoiding build up of foul odours.
+In the case of STPs, the locations are screen chambers, detritors, equalization tanks, primary clarifiers, sludge thickeners, sludge digesters and sludge dewatering units.
+5-19
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+4. The difference between total solids and suspended solids is the dissolved solids. When calculating its concentration, the dissolved solids in the freshwater used by the ULB must be added to arrive at the values in raw sewage.
+5. The raw sewage pH generally ranges between 6.8 to 8.0 depending on raw water quality.
+6. The major nitrogen compound in domestic waste is urea CO(NH,),, which is readily hydrolyzed to os ammonia (NH,) and carbon dioxide (CO,) by the enzyme urease present in sewage. Hence, NH, constitutes the major fraction of total nitrogen in domestic sewage.
+When the treated sewage is discharged into the rivers, the ratio of the respective flows decides the concentration of these parameters in the blended river water. The quality of surface waters for specified uses are shown in Table 5.2
+Table 5.2 Use based classification of surface waters in India (All values are in mg/I unless otherwise specified therein)
+Class | Designated best use Criteria Limits Drinking water source pH Somes a__| Without conventional Dissolved Oxygen (D O) 6 or more treatment but after BOD 2 or less aieintocdan Total Coliform MPN / 100 mi 50 or less pH 6.5 to 8.5 B Outdoor bathing Dissolved Oxygen (D O) 5 or more (organized) BOD 3 or less Total Coliform MPN / 1000 ml 50 or less Drinking water source pH 6.5 to 8.5 Cc with conventional Dissolved Oxygen (D O) 4 or more treatment followed by | BOD 3 or less Giemvecton Total Coliform, MPN / 1000 ml 5000 or less 7 Swi lk pH 6.5 to 8.5 ropagation of wild life [-- D and fisheries Dissolved Oxygen (D O) 4 or more Free Ammonia 1.2 mg/l or less pH 6.0 to 8.5 Irrigation, industrial Electrical Conductivity, micro < 2250 E | cooling, and controlled | mhos/cm waste disposal Sodium Absorption Ratio (SAR) < 26 Boron <2 mg/l
+Source: The Environment (Protection) Rules, 1986 in http://cpcb.nic.in/GeneralStandards.pdf
+The objective of sewage treatment is to reduce the polluting substances to (a) the standards laid down by the Ministry of Environment and Forests (MoEF) of the Government of India (GOI) and these cannot be relaxed by the State Pollution Control Boards (PCB), but they can prescribe more stringent standards specific to the discharge environment and (b) the specified limits of faecal coliforms laid down by the National River Conservation Directorate (NRCD). These standards are compiled and presented in Table 5.3.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The prevailing technology options for odour control in STPs are compiled in Appendix A.5-1. In essence, the options are in providing a cover over such units to contain the odourous gas and air mixture and then draw it into a gas purification unit and then condition the purified air to be pumped back into the enclosure.
+The illustrations of the hydrogen sulphide stripping units described in Figure 6.14 in Chapter 6 can be followed. Their design criteria will be as per the respective equipment manufacturers.
+For this purpose, the layout of the various unit operations is best arranged in such a way to group the odour causing units together for a single master enveloping dome instead of multiple domes over each of the units. At the same time, the contained space must permit access to the mechanical equipment for repairs, renewals etc. In general, a circular configuration will be relatively advantageous in economically providing a funicular polygon type of dome using a translucent, synthetic non corrosive light weight material for the dome. The dome itself can be raised free of the structure during the repairs and renewals to provide unhindered access and visibility in work. During the containment position, the free air space above the unit can be minimal so that the volume of air-gas mixture to be purified will be minimal and will permit higher concentration of the gas which will help in better efficiency in purification. One such layout at the Thiruvottoyur 31 MLD capacity STP of CMWSSB now under construction in the peripheral urban location of Chennai is shown in Figure 5.17.
+O m_ wide’ Road
+Figure 5.17 Layout of the civil units at the 31 MLD Thiruvottiyur STP of CMWSSB
+The circular layout at right incorporates the raw sewage equalization tank (9), primary clarifier (10), sludge thickener (23) and sludge digester (24). The circular unit at left incorporates the aeration tank (11), secondary clarifier (12), tertiary filter (13) sumps for sludge, filtrate etc (13a to 13c) and chlorine contact tank (14). It may be seen that the odour causing units of raw sewage equalization tank, primary clarifier, sludge thickener and sludge digester are laid out into a single integrated structure for easy odour control and additional dome- type enclosure facility in later days.
+5-20
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.3.7.1. Buffer zone around the STP
+Adequate measures may be taken for de-odourization in the STP. The units in the STP which need deodorization system are screen chambers, grit chamber, primary clarifier, sludge thickening and dewatering units. However, the odor emissions are negligible for sludge treatment facilities of extended aeration systems due to in-situ aerobic digestion of sludge. Wherever the STPs are provided with de-odourization system, specific buffer zones are not required.
+In case of STP’s where de-odorization system cannot be provided, an aerial / peripheral distance of 100 m from the odour-producing units to the habitation is recommended. However, this distance can be reduced by conducting public consultation.
+5.3.8 Required Engineering Data
+The mandatory data shall include:
+a) Contour map and elevations connected to the nearest Survey of India permanent bench mark.
+b) Soil tests till it attains hard stratum and test bores at a grid of 500 m squares
+c) Rainfall of nearest observatory for at least 50 years
+d) Highest intensity of rainfall
+e) Earthquake records of the region
+f) Maximum flood level at the site and in the identified receiving water
+g) Wind rose.
+5.3.9 Design Period
+This shall be as in Table 2.10f Chapter 2.
+5.3.10 Sewers and Conduits
+Generally, urban sewerage schemes involve large volumes of sewage. The sewers conveying it to the STPs can be pipes or in-situ constructed conduits passing through dense areas. These conduits shall be preferably non-corrosive materials such as Cl or DI pipes.
+They can also be RCC pipes with high alumina cement lining and adequate wall thickness to withstand the traffic loads in public roads. Pre-stressed concrete pipes are not recommended.
+This is because if the steel is corroded by Hydrogen sulphide from the sewage, it will lose its thickness. This will affect the ability of the steel rods to withstand the pre-stressed tension and they may snap. Then the entire pipe will crack. These cannot be repaired easily at site.
+The old brick-arch sewers are good against corrosion, but the challenges are procuring quality bricks, availability of dedicated skilled masons and difficulties of future repairs if needed.
+5-21
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.3.11 Installation of Mechanical Equipment
+The general arrangement (GA) drawing of each mechanical equipment erected in its civil works tank is called the GA drawing. These drawings shall show clearly the way the bolts, nuts etc are securely fixed in the civil works. It is better if the drawing clearly states the sequence of removing the equipment later on, when needed. It shall be the basis for the erection of the equipment. All steel parts shall be sand blasted and then painted with the approved primer and first coat before it can be assembled at site. All bought out equipment parts shall be once again checked at site for scratches and peelings of paints and rectified before permitting the erection. Levelling of overflow weir edges shall be done by guiding the finished levels with the help of two levelling instruments placed perpendicular to each other and focusing on the same reference at a given time. The run of mechanical equipment first involves the run of electrical prime movers and shall not be run for unduly long periods. The sludge scrapper in clarifiers shall be completed in their erection along with screeding of the inclined floor.
+5.3.12 Unit Bypasses
+Bypass arrangements shall be by gravity either by a direct outfall conduit or through a dedicated terminal tank before the outfall conduit. In the case of a tank, its volume shall be equal to the buffer volume needed as calculated by mass diagram (Appendix A.5.2). However, the economics of such a dedicated terminal tank versus the size of the outfall conduit to handle the peak flow shall also be considered before arriving at a decision. It should be possible to chlorinate this volume to the same level as for treated sewage before discharge. If pipes or conduits of RCC are used, they shall be with protection by High Alumina cement or sulphate resistant cement. They can also be of other pipe materials or brick masonry conduit. All such pipes or conduits shall be designed for a velocity of not less than 0.6 m/s and not more than 2.5 m/sec.
+The bypass facility is to be provided after each location as the screen chamber, detritor and the primary clarifier. There shall not be any bypass before the secondary clarifiers of activated sludge plants because the MLSS will be washed out. The chlorinator should be designed to handle a dosage of 10 mg/L. The volume of the chlorine contact tank shall be 30 minutes based on the average flow. The discharge location shall be got approved from the PCB. Its physical arrangements shall be carried out under intimation to the pollution control authorities and the authority in charge of the waterways.
+5.3.13 Unit Dewatering
+Dewatering of treatment units is not a standard requirement in STPs because the sewage flow is for 24 hours 7 days a week. However, if civil work in a tank is needed for maintenance, the dewatering becomes necessary. All units shall be constructed with a puddle flange pipe of not less than 150 mm ID in the side-wall just above the formation level and provided with an isolation valve and closed by a removable blank flange on the airside. A portable diesel based pump set can be connected at this flange to pump out the contents into the plant bypass chambers. This pumping is necessary because these chambers in the by pass pipe-line will have their sidewalls at the same elevation as the sidewalls of treatment units, and hence, gravity dewatering is not possible.
+5-22
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.3.14 Floatation
+Floatation as a method of removing the suspended matters is not usually followed in biological STPs. Their only application is in removing oil & grease from raw sewage if industrial uncontrolled sewage enters into the sewage in the collection system. The oil & grease enters the sewers as free oil and grease. However due to the turbulence of the flow in sewers, pump sets, pumping mains, etc. It results in water and oil forming an “emulsion”. These will not float like oil & grease and they remain distributed in the entire sewage. Thus they cannot be removed directly by floatation. The emulsions in sewage are usually oil in water emulsions. These emulsions must be first broken up by chemical reactions to release the free oil and grease. Then only they can be removed by floatation. This breaking of the emulsions is done by adding chemicals like alum or polyelectrolytes. This is referred to as “de-emulsification”. Thereafter the sewage can be allowed to stand still to allow the de-emulsified oil and grease to float. This is removed by skimming and is called scum. If fine air bubbles are intimately dispersed into the de-emulsified sewage by passing the mixture through pressurised tubes, the bubbles get more intimately bonded to the oil and grease particles. Thereafter the mixture is released immediately into a shallow tank. Here the air bubbles and the de-emulsified oil and grease rise rapidly as scum, and are removed by skimmers. The subnatant of the tank is the oil & grease removed sewage. These are all patented units and overall design criteria cannot be prescribed. Usually this is provided after the screens and grit removal.
+5.3.15 Construction Materials
+5.3.15.1 Concrete
+This section gives only the guidelines and not exhaustive specifications. In general, RCC is the preferred material for civil structures and shall follow IS: 456 and IS: 3370. The cement shall be of IS: 269 with the latest revision thereof for 33 grade ordinary Portland cement, IS: 12330 for sulphate resistance cement, IS: 8112 with the latest revision thereof for 43 grade ordinary Portland cement and IS: 12269 with the latest revision thereof for 53 grade ordinary Portland cement as the case may be. Sand shall follow IS: 2116. Coarse and fine aggregates (stone and sand) shall follow IS: 383 and IS: 456. The maximum quantities of deleterious materials in the aggregates, as determined in accordance with IS: 2386 (Part Il) shall not exceed the limits given in Table | of IS: 383 All Reinforcement steel should be either of the following:
+(a) Fusion Bonded Epoxy coated having not less than 175 microns thickness and up to 300 microns to reinforcement of all diameters as per IS: 13620 for RTS rods. (b)The binding wire should be of PVC coated and the exposed portion if any after bar bending work should be covered with the Epoxy paint supplied by the coating agency. (c) CTD of high strength deformed CRS steel reinforcement bars conforming to relevant BIS codes (Gr Fe 415, BIS code 1786-1985) from producers approved by the Ministry of Steel (MoS) of GOI.
+Water proofing on the inside surface of all liquid retaining structures (except sludge digester and gas holding tank, which shall be of sulphate resistant cement and solvent free epoxy painted) shall be made by thoroughly cleaning of all the dust, grit, grease, oily matter, and other deleterious material.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+This will be followed by three coats of sodium silicate solution in a proportion of 1 part of sodium silicate to 3 part of water applied for one litre of solution, to cover 4 sqm of surface, and each coating allowed to dry for 24 hours.
+5.3.15.2 Structural Steel
+Wherever a structural steel member like channels, angles, | sections etc used in mechanical equipment, gets in contact with sewage it requires special precautions. The sludge scrapers in the floor of clarifiers are held in position by mild steel angles suspended from the walkway platform of the clarifier. These are partly inside the sewage and partly above it. The wind action of the sewage causes oscillation of the sewage surface. This results in alternate exposure of steel to wetting and drying. This condition accelerates the corrosion. In such cases, the steel member shall be spliced with SS members for 30 cm above and 30 cm below the sewage surface. Epoxy or special polymer painting of the other portions of steel is needed. Before painting, the bare steel shall be sand blasted to SA 2.5 Swedish standard SIS 05 5900 with a surface profile not exceeding 65 microns or the equivalent specifications of ASTM. Where sand blasting is not possible, manual chipping or wire brushing to remove loose rust and scale shall be permitted to ST 2 Swedish standard SIS 05 5900. Solvent free epoxy coating shall be for 360 microns and curing shall be done for 7 days, at room temperature if the temperature is less than 15°C, the surface shall be warmed up by in candescent lamps, heaters, blowers or infrared lamp.
+5.3.15.3 Steel Pipes
+Bar / wire wrapped steel cylinder pipes with cement mortar lining and coating (including specials) conforming to IS: 15155 shall be permitted for large diameter pipelines that are not laid under concrete structures but only under roadways and freeways. For pipelines under concrete structures, preferred material shall be DI, Cl or high alumina RCC pipes and with O-ring joints for all these.
+5.3.16 Coating and Painting
+Already covered under Section 5.3.15.1
+5.3.17 Operating the Equipment
+All the operations of equipment shall be carried out as per the preventive maintenance manual of the respective equipment manufacturer and an independent quarterly external third party inspection and certification.
+5.3.18 | Erosion Control during Construction
+The site shall be first set out with a ditch drain in kutcha earthwork with stone boulders loosely placed in a trapezoidal section to intercept all overland runoffs from the surrounding areas onto the STP site. The termination of the ditch drain shall be into a public water course by gravity and if this is not possible a dyke and temporary diesel driven pump sets shall be readied before the monsoon and manned 24 hours seven days a week for the full monsoon period.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Where this type of prevention appears too complicated for reasons like land availability etc., a diaphragm wall shall be first constructed all around the STP site with its sill at least 50 cm above the MEL of the area at the entry and exit at the STP site. Within the STP site, temporary ditch drains along the proposed road alignments shall be provided and the storm water pumped out to the nearest water course. The use of well point system is also recommended.
+5.3.19 Grading and Landscaping
+The grading of the finished site shall be such that the riding surface of the roads shall be at least 20 cm above the finished ground level on both sides. There shall be a suitable chamber to drain the storm water to the drains on both sides. In main arterial roads, the free land between the edge of storm water drains and the nearest structure shall be not less than 3 m to permit the laying and maintenance of water pipelines, sewers, manholes, power cables, street-lights, instrumentation cables and interconnecting pipelines between STP units. In advanced countries, the cables and interconnecting pipelines between units are taken through RCC walk through box culverts connecting the units below GL. This permits their future maintenance by walking through the box culverts and without any digging up the formed ground. Such man entry box culverts shall follow all the safety precautions for confined spaces and especially the indoor air quality by forced ventilation and adequate lighting and emergency communication facilities. Landscaping shall be confined only to turfing. Flowering plants if used shall be housed only in dedicated ornamental pots or concrete troughs. Trees with spread out roots should never be permitted within the STP site and for clear m from any civil structure. This is because, these roots are known to go in search of water and even pierce through the sidewalls and floor of concrete structures. Thereafter, they will corrode the reinforcement steel rods and weaken the concrete side walls. A good grading and landscaping is shown in Figure 5.18, Figure 5.19 and Figure 5.20 at the Vrishabhavathi Valley STP at Bangalore. The fountain in Figure 5.19 is with the treated sewage.
+6
+
+Source: BWSSB
+Figure 5.18 Grading and landscaping at Vrishabhavathi Valley STP, Bangalore
+5-25
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+
+Source:BWSSB
+Figure 5.19 Treated Sewage Fountain at Vrishabhavathi Valley STP, Bangalore
+
+Source: BWSSB
+Figure 5.20 Grading and landscaping at Vrishabhavathi Valley STP, Bangalore
+5.4 PLANT OUTFALLS
+The outfall takes the treated sewage from the STP to the disposal location. It can be either a gravity conduit or pumped conduit. The guidelines of section 5.3.10 apply here also. It shall be designed for the DWF if equalization basin is provided in the STP. If not, it shall be designed for the peak flow.
+5 - 26
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+It shall be constructed with the invert at minimum of 0.5 m above the MFL of the receiving water body or other regulations by the local authority. The discharge shall be first let into a receiving well and then spill over to the river or water body. The designs of the receiving well shall be got approved by the competent local body before construction.
+The receiving well shall be provided with RCC removable cover slabs of heavy duty such that where required, the full plan view of the well can be ventilated to permit man entry safely when required. The top of the cover shall be sloping with a finish of coarse aggregate like a stucco finish to ensure that it is not used for squatting or as a leisure spot.
+There shall be two heavy duty manhole covers on the slab at opposite ends and a stub ventilating pipe with a downward “Tee” and 90 degree bends at each end duly covered with synthetic mosquito mesh secured by nylon ropes with their ends heat sealed.
+5.4.1. Discharge —Physical Impact Control
+The main objective is to avoid erosion of the banks of the water course or river or reservoir due to the hydraulic turbulence of the treated sewage falling and running over these earth surfaces. This will be controlled by the spillway design.
+5.4.2 Protection and Maintenance of Outfalls
+This shall be done only by the competent local authority in charge of the water course or river or reservoir. The annual cost shall be paid to them as part of O&M cost of the STP.
+5.4.3. Sampling Provisions
+Sampling provisions are needed for grab sampling in case of manual collection and automatic instrumentation based on-line testing for automated sampling. The sample collection facility shall be provided in the firm and level ground portion before the bunds and on the roadside.
+This shall be by means of a scour pipe enclosed in a masonry chamber with removable heavy duty Cl manhole framelid. Trying to sample at the exact discharge end is not necessary as it involves risk of the person falling into the water course or river or reservoir.
+5.5 ESSENTIAL FACILITIES
+5.5.1 Emergency Power Facilities
+The emergency power facilities will be as in Section 5.12 in the electrical section.
+5.5.2 Water Supply
+The water supply at the STP shall be provided on the same lines as a public water supply system as in the CPHEEO manual on water supply and treatment.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.5.3 Sanitary Facilities
+Toilets and baths in the STP site are to be judiciously located so that the operator need not have to walk long distances. As the sewage flows at these locations will be very small and intermittent, septic tanks shall be provided at each location. The tank shall be emptied by a sewer lorry as part of the O&M segment of the city sewerage system. It shall discharge it into the raw sewage receiving structure of the STP.
+5.5.4 Flow Measurement
+This shall be as per Section 4.15.
+5.5.5 Laboratory
+This is dealt with in Appendix A.5.3, Appendix A.5.4 and Appendix A.5.5.
+5.6 SCREENING, GRIT REMOVAL AND FLOW EQUALIZATION
+5.6.1 Screening
+Screening is essential for removal of floating materials which are mainly sachets, plastic sheet bits, leaves, fibres, rags, etc. If these are not removed, they will get into the pumps and entangle in the impellers. They can also be drawn into suction pipes and choke them and it is difficult to locate their position in the pipeline. They can cause objectionable shoreline conditions where disposal into sea is practiced. Screens are used ahead of pumping stations, meters and as a first step in all STPs. A screen is a device with openings generally of uniform size. The screening element may consist of parallel bars, rods, gratings or wire mesh or perforated plates and the openings may be of any shape, although generally they are contrived from circular or rectangular bars. It is recommended that three sequential stages of screens shall be provided being coarse, followed by medium and followed by fine screens. A typical design example is shown in Appendix A.5.6.
+5.6.1.1 Coarse Screens
+They serve more as protective devices in contrast to fine screens, which function as treatment devices. Coarse screens are usually bar screens and are sometimes used in conjunction with comminuting devices. A bar screen is composed of vertical or inclined bars spaced at equal intervals across a channel through which sewage flows. It is usual to provide a bar screen with relatively large openings of 25 mm. Bar screens are usually raked clean manually or by mechanical devices. These rakes sweep the entire screen removing the floating substances. Some mechanical cleaners utilize endless chains or cables to move the rake teeth through the screen openings. Screenings are raked to a platform with perforations which permits the drainage of water content back to the unit.
+Hand cleaned racks are set usually at an angle of 45 to 60 degrees to the horizontal to increase the effective cleaning surface and facilitate the raking operations. Experience indicates that the area of the vertical projections of the space between the bars measured across the direction of the flow should be about twice the area of the feeding sewer.
+5-28
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Mechanically cleaned racks are generally erected almost vertically. Such bar screens have openings 25% in excess of the cross section of the sewage channel. Their area is usually half of that required for hand raked screens. Additional provision should be available for manual raking to take care of the situations where the mechanical rakes are temporarily out of order. Plants using mechanically cleaned screens have controls for (a) manual start and stop (b) automatic start and stop by clock control (c) high level switch (d) high level alarm (e) starting switch or overload switch actuated by loss of head and (f) overload alarm. The fabrication of screens should be such that bolts, cross bars, etc., will not interfere with raking operations.
+5.6.1.2 Medium Screens
+Medium bar screens have clear openings of 12 mm. Bars are usually 10 mm thick on the upstream side and taper slightly to the downstream side. These mechanically raked units are used before all pumps or treatment units such as the stabilization ponds. The bars used for the screens are rectangular in cross-section, usually about 10 mm x 50 mm and are placed with the larger dimension parallel to the flow. A weir on the side of the screen may be used as an overflow bypass.
+5.6.1.3 Fine Screens
+Fine screens are not normally suitable for raw sewage directly because of the clogging possibilities. They are mechanically cleaned devices using perforated plates, woven wire cloth or very closely spaced bars with clear openings of 5 mm or may be of the drum or disc type, mechanically cleaned and continuously operated.
+Fine screens have generally a net submerged open area of not less than 0.05 m? for every 1000 m? of average daily flow of sewage from a separate system, the corresponding figure being 0.075 m? for combined systems. They are also used for beach protection where sewage without any further treatment is discharged into sea for disposal by dilution in situations where sewerage systems are not yet in place.
+5.6.1.4 Comminuting Devices
+A comminuting device is a mechanically cleaned screen which incorporates a cutting mechanism that shreds the retained material and enabling it to pass along with the sewage. The solids from the comminutor however, may lead to the production of more scum in the digester.
+They are recommended for smaller sized STPs of up to 1 MLD.
+5.6.1.5 Location of Screens
+Screening devices are usually located where they are readily accessible because the nature of materials handled requires frequent inspection and maintenance of the installation. Where screens are placed in deep pits or channels, it is necessary to provide sufficiently wide approaches from the top and ample working space for easy access and maintenance.
+Provision should be made for the-location of penstocks and bypass arrangements for the screens.
+5-29
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Table 5.3 General standards for Discharge of Environmental Pollutants, Part A: Effluents as per Schedule VI of the Environmental (Protection) Rules 1986 and National River Conservation Directorate Guidelines for Faecal Coliforms, (Values in mg/l unless stated)
+Standards No Characteristics Surface | Sewers, | for. | Coastal Water A Irrigation| Areas 1 | Colour and odour (B) (B) (B) 2 |SS 100 600 200 | (C), (D) 3 | Particle size of SS (E) - - (F), (G) 4 | pH value 5.5 to 9.0 5 | Temperature (H) - - (H) 6 | Oil and grease 10 20 10 10 7 | Total residual chlorine 1.0 - - 1.0 8 | Ammoniacal nitrogen (as N) 50 50 : 50 9 | Total Kjeldahl Nitrogen, (TKN) (as N) 100 - - 100 10 | Free ammonia (as NH3) 5.0 - - 5.0 11 | Biochemical Oxygen Demand 30 350 100 100 12 | Chemical Oxygen Demand 250 - - 250 13 | Arsenic (as As) 0.2 14 | Mercury (as Hg) 0.01 0.01 - 0.01 15 | Lead (as Pb) 0.1 1.0 - 2.0 16 | Cadmium (as Cd) 2.0 1.0 - 2.0 17 | Hexavalent Chromium (as Cr 6+) 0.1 2.0 - 1.0 18 | Total Chromium (as Cr) 2.0 2.0 - 2.0 19 | Copper (as Cu) 3.0 3.0 - 3.0 20 | Zinc (as Zn) 5.0 15.0 - 15.0 21 | Selenium (as Se) 0.05 0.05 - 0.05 22 | Nickel (as Ni) 3.0 3.0 - 5.0 23 | Cyanide (as CN) 0.2 2.0 0.2 0.2 24 | Fluoride (as F) 2.0 15.0 - 15.0 25 | Dissolved phosphates (as P) 5.0 - - - 26 | Sulphide (as S) 2.0 - - 5.0 27 | Phenolic compounds (as CgHsOH) 1.0 5.0 - 5.0 Radioactive materials 28 | Alpha emitters, micro curie/L 10° 107 10° 10° Beta emitters, micro curie/L 10° 10° 107 10° 29 | Bio-assay test (I) 30 | Manganese (as Mn), 2.0 2.0 - 2.0 31 | Iron (as Fe), 3.0 3.0 - 3.0 32 | Vanadium (as V), 0.2 0.2 - 0.2 33 | Nitrate Nitrogen (as N), 10.0 - - 20.0 onto land into water
+34. | Faecal Coliform, MPN/100 ml for discharge
+(J) 1,000
+(K) (J) (K) 10,000 | 1,000 | 10,000
+Explanations of notations are given in next page
+5-3
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.6.1.6 Housing of Screens
+The need for a structure to house the screening equipment depends on two factors viz., the design of the equipment and the climatic conditions. If climatic conditions are not severe and could be withstood by the equipment, the screen housing can be omitted. Mechanically cleaned screens generally need suitable housing to protect the equipment, prevent accidents to operating personnel and improve the appearance of the STP. Ventilation of the housing is necessary to prevent accumulation of moisture and removal of corrosive atmosphere. An illustration is shown in Figure 5.21.
+Koyambedu S.T.P
+Figure 5.21 Mechanical screen with screen housing and ventilation at Koyambedu STP in Chennai. Manual screen and bypass channel screen in between the mechanical and manual screens is also seen
+5.6.1.7 Hydraulics
+A screen by its very nature and function collects material which will interfere with the flow. If the screen is cleaned continuously by mechanical arrangement, this interference will be kept to a minimum. Screens with intermittent cleaning arrangement are likely to produce surges of relatively high flow soon after cleaning. The usually accepted design is to place the base of the screen several centimetres below the invert of the approach channel and steepen the grade of the influent conduit immediately before the screen.
+5.6.1.8 Velocity
+The velocity of flow ahead of and through a screen varies materially and affects its operation. The lower the velocity through the screen, the greater is the amount of screenings that would be removed from sewage. However, the lower the velocity, the greater would be the amount of solids deposited in the channel. Hence, the design velocity should be such as to permit 100% removal of material of certain size without undue depositions. Velocities of 0.6 to 1.2 m/s through the open area for the peak flows have been used satisfactorily. When considerable amounts of storm water are to be handled, approach velocities of about 0.8 m/s are desirable to avoid grit deposition at the bottom of the screen, which might otherwise become inoperative when most needed during storm though lower value of 0.6 m/s is used in current practice.
+5-30
+
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Further, the velocity at low flows in the approach channel should not be less than 0.3 m/s to avoid deposition of solids. A straight channel before the screen is mandatory. Its length shall be a minimum of 5 times the width of the screen chamber. A similar channel after the channel is ideal for good hydraulics. Velocities can be got in the channel before the screen by adjusting the floor slope of the channel. These will ensure good velocity distribution across the screen and maximum effectiveness of the device.
+5.6.1.9 Head Loss
+Head loss varies with the quantity and nature of screenings allowed to accumulate between cleanings. The head loss created by a clean screen may be calculated by considering the flow and the effective areas of the screen openings, the latter being the sum of the vertical projections of the openings. The head loss through clean flat bar screens is calculated by the following formula:
+h=0.0729(V? —v")
+(5 1)
+where,
+h: Head loss in m
+V: Velocity through the screen in m/s
+Vv: Velocity before the screen in m/s
+Usually accepted practice is to provide loss of head of 0.15 m but the maximum loss with clogged hand cleaned screen should not exceed 0.3 m. For the mechanically cleaned screen, the head loss is specified by the manufacturers.
+Another formula often used to determine the head loss through a bar rack is Kirschmer’s equation:
+_ pay 4/3 , h= BW /b)"~h, Sin@
+(5.2)
+where,
+hh: Head loss, in m
+B: Bar shape factor which is assigned value of 2.42 for sharp edged rectangular bar, 1.83 for rectangular bar with semicircle upstream, 1.79 for circular, and 1.67 for rectangular bar with both u/s and d/s face as semi-circular
+W: Maximum width of bar facing the flow, m
+b: Minimum clear spacing between bars, m
+hv: Velocity head of flow approaching rack, m
+0: Angle of inclination of rack with the horizontal
+5-31
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The head loss through fine screens is given by the formula
+h=(/2g\Q/CAy
+(5.3)
+where,
+hh: Head loss, m
+Q: Discharge, m/s
+C: Coefficient of discharge (typical value 0.6)
+A: Effective submerged open area, m2
+5.6.1.10 Quantity of Screenings
+The quantity of screenings varies with the size of screen used and on the nature of sewage. Generally it has been found that for every the screenings from sanitary sewage vary from 0.0015 to 0.015 m?/ million litres with screen sizes having clear opening of 100 mm and 25 mm respectively.
+5.6.1.11 Other Screens
+5.6.1.11.1 Rotary Drum Screens
+Where the incoming sewage to the STP is at a higher elevation than ground level, the use of horizontal rotary screen is advantageous in that it avoids the need for manual scraping and the complicated forward and backward mechanical rakes. A typical drawing is shown in Figure 5.22.
+1 Inlet 2 Head box 3 Wedge-wire drum 4 Doctor blade 5 High pressure spray 6 Drive motor ——— EFFLU
+INFLUENT
+Figure 5.22 Typical rotary drum screen
+5-32
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The inlet sewage skims over the rotating screen and the screenings are intercepted and are rotated forward and to be are scraped onto conveyor belting. The screened sewage will go through the slots and fall downwards and get collected in a bottom trough and in the process it releases any sticking screenings to the circular screen in its downward rotation and the screenings float up for the screening on the upward movement. The screened sewage at the bottom can be collected in a channel and taken out in any suitable direction for downstream units. Though there are advantages of a simple operating system, there is the disadvantage of higher head loss compared to the bar screens due to the drop in sewage elevation for the height of the drum. Design criteria for these are vendor based and hence, these can be alternative offers in tender calls and then decided after evaluating the technical aspects. Their design criteria are generally as per the chosen manufacturer’s design standards.
+5.6.1.11.2 Circular Wedge Wire Screens
+These are relatively simpler screens which operate on the principle shown in Figure 5.23
+0.75 KW cu HAIN GAURD GEARED MOTOR SCRAPER SUPPORT MACHINE s $8304 CAM(TYP) fore BLADE (TYP) SCRAPER ARM [ $8304 ‘sean $S304 ° SS304-APRON LOADED) ‘CENTER APRON z PIVOT PIN \\ Q = SCRAPER FRAME PLUMMER BLOCK/ 5 $8304 BEARINGS (TYP) i SS304-BAR RAKE 3 FLOW 50X6 THK FLATS 12GAP 7 | RCC CHANNEL Lx ELEVATION VIEW - xX
+(SPRING
+SHAFT-SS304
+Figure 5.23 Typical circular wedge wire screen
+The screen rods are usually wedge shaped which give a narrower slit in the upstream than the downstream slit of the screen openings and this prevents the clumping and jamming of the screenings while flowing across the slits. The screenings are continuously propelled by wire brushes on rotating arms and when they move up above the elevation of the screen rods, the screenings are ejected over a conveyor belt by the release of a spring loaded mechanism in the tubular arms holding the wire brush. The loss of head is just about the same as compared to the bar screens and the mechanism is simple for local servicing. Their design criteria are generally as per the chosen manufacturer’s design standards. An installation is shown in Figure 5.24 overleaf.
+5.6.1.12 Screen Compactor
+The Screen Compactor is a unit which combines the following. The screen is usually a drilled or wedge wire metal screen section with mesh sizes that can be fabricated to suit and typically can be in the range of 0.25 mm to 10 mm.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+
+Figure 5.24 UNIDO type circular wedge wire screen seen from upstream at left and from downstream at right in Ramanathapuram STP of Tamilnadu
+Source TWAD Board, Chennai, Ramanathapuram STP
+The conveyor is used to transmit the captured solids out of the sewage and dewater by gravity conveying the separated solids towards the pressing zone where it gets dewatered and compresses the screenings to reduce the volume. Their design criteria are generally as per the chosen manufacturer’s design standards. This is shown in Figure 5.25.
+
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.6.1.13 Screw Press
+These are relatively more modern and are illustrated in Figure 5.26. The progressive compaction in the inclined conduit simultaneously, helps dewatering the screenings and compacting. Their design criteria are generally as per the chosen manufacturer’s design standards.
+HEAD BOX PRESSURE CONE SCREENS STEAM CONDENSATE OUTLET INLET FILTRATE DRIVEN SPROCKET CAE DISCHARGE Screw Press Cross Section
+Figure 5.26 Typical screw press
+5.6.1.14 Disposal of Screenings
+The methods of disposal of screenings could be burial or composting. The screenings should not be left in the open or transported in uncovered conveyors as it would create nuisance due to flies and insects. If conveyors are used, they should be kept as short as possible for sanitary reasons. Burial in trenches usually 7.5 cm to 10 cm deep is practiced particularly in small installations.
+At large works, where sufficient land for burial is not available within a reasonable distance from the plant, screenings shall be transported and mixed with town refuse for production of compost or for further processing and disposal as per guidelines / norms of the local PCB.
+5.6.2. Grit Removal
+Grit removal is necessary to protect the moving mechanical equipment and pump elements from abrasion and accompanying abnormal wear and tear. Removal of grit also reduces the frequency of cleaning of digesters and settling tanks. It is desirable to provide screens or comminuting device ahead of grit chambers to reduce the effect of rags and other large floating materials on the mechanical equipment, in case of mechanized grit chamber.
+However, where sewers are laid at such depths as to make the location of grit chambers ahead of pumping units undesirable or uneconomical, only a bar screen is provided ahead of pumps, with grit chambers and other units following the pumps.
+Accordingly, the sewage after removal of grit shall be as far as possible free of grit particles. The grit removal units should always have 100% standby.
+5-35
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.6.2.1 Composition of Grit
+Grit in sewage consists of coarse particles of sand, ash and clinkers, egg shells, bone chips and many inert materials inorganic in nature. Both quality and quantity of grit varies depending upon (a) types of street surfaces encountered (b) relative areas served (c) climatic conditions (d) types of inlets and catch basins (e) amount of storm water diverted from combined sewers at overflow points (f) sewer grades (g) construction and condition of sewer system (h) ground and ground water characteristics (i) industrial wastes (j) relative use of dumping chutes or pail depots where night soil and other solid wastes are admitted to sewers and (k) social habits. The specific gravity of the grit is usually 2.4 to 2.65. Grit is non-putrescible and possesses a higher hydraulic subsidence value than organic solids. Hence, it is possible to separate the gritty material from organic solids by differential sedimentation in a grit chamber.
+5.6.2.2 Types
+Grit chambers are of three major types as follows:
+i) Velocity controlled V shaped long grit channels
+ii) Square shaped chambers with entry and exit on opposite sides and mild hopper
+iii) Vortex type cone and the centrifugal action plummets the grit to the bottom
+They are mechanically cleaned and manually cleaned. The choice depends on several factors such as the quantity and quality of grit to be handled, head loss requirements, space requirements, topography and economic considerations with respect to both capital and operating costs. In very small plants, mechanization may be uneconomical. For STP flows of more than 10 MLD, mechanized grit removal units are preferred.
+5.6.2.3 Vortex Type Units
+The sewage is fed tangentially to induce a vortex type of flow, which will funnel the grit towards the centre, and hence be drawn down at the bottom chamber. An auxiliary agitator at this location keeps the grit in suspension and hence it is washed free of organics. The rim flow of the vortex is the degritted sewage to downstream units. The grit at the bottom can be either drained onto a grit filter bed by gravity or pumped to the beds depending on the levels. The filtrate is returned to the raw sewage. Though the centrifugal force and agitation are good controlling mechanisms, the additional head loss incurred in handling the filtrate and pumping if needed are comparatively avoided in the case of velocity controlled channels or detritors. This unit has its advantages in situations where sewage flow rates and durations vary widely. The hydraulic energy required for the vortex may compel the need to impart additional pumped energy to the sewage before degritting. A typical vortex type unit is shown in Figure 5.27 overleaf.
+5.6.2.4 Vortex Type Units with Scum Removal
+These are similar in their function to the vortex grit separator and have an additional provision to remove the scum. This is useful in situations where this problem is encountered in raw sewage.
+5 - 36
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+<I Outlet Grit discharge
+Figure 5.27 Hydraulic regimen of vortex grit separator
+As otherwise, these are similar in their function and grit separation methods to vortex grit separator. A typical vortex type unit is shown in Figure 5.28.
+Inlet Circumferential scumboard Outlet Scum discharge Aeration system Separator cone Grit discharge
+Figure 5.28 Hydraulic regimen of vortex and scum grit separator
+5-37
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.6.2.5 Aerated Grit Chambers
+An aerated grit chamber is a special form of grit chamber consisting of a standard spiral-flow aeration tank provided with air-diffusion tubes placed on one side of the tank, 0.6 to 1 m from the bottom. The grit particles tend to settle down to the bottom of the tank at rates dependent upon the particle size and the bottom velocity of roll of the spiral flow. This is in turn controlled by the rate of air diffusion through the diffuser tubes and the shape of the tank. The heavier grit particles with their higher settling velocities drop down to the floor whereas the lighter organic particles are carried with roll of the spiral motion and eventually out of the tank. The velocity of roll, however, should not exceed the critical velocity of scour of grit particles. Normally, a transverse velocity of flow, not exceeding 0.4 m/s to 0.6 m/s at the top of the tank should satisfy this requirement for differential scour. No separate grit washing mechanism or control device for horizontal velocity is necessary in aerated grit chambers. A typical drawing is shown in Figure 5.29. The aerated de gritting removals are reproduced from WEF MOP 11 hereunder.
+Transverse velocity at surface 0.6-0.8 m/s Depth-to-width ratio 1.5:1 to 2:1 Air supply 4.6-7.7 I/m/s of length 0.3-0.4 m? /m? Detention time 3-5 min (peak) Quantity of grit 7.5-75 ml/m® Quantity of scum (skimmings) 7.5-45 mli/m?
+Helical liquid
+Source: EPA
+Figure 5.29 Aerated grit chamber
+5-38
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.6.2.6 Clearing of the Grit
+Manual clearing of the grit is to be avoided except in the case of very small STPs of less than 1 MLD where velocity controlled channels can be cleared by the operator using a shovel and walking on a platform along the length. Mechanical clearing is advocated and these are provided with mechanical equipment for not only collection but also washing of grit and can be operated on either a continuous or an intermittent basis. Scraper blades or ploughs rotated by a motor drive, collect the grit settled on the floor of the grit chamber. The grit so collected is elevated to the ground level by several mechanisms such as bucket elevators, jet pump, screws and air lift. The grit washing mechanisms are also of several designs most of which are agitation devices using either water or air to produce a washing action. In intermittently (normally once or twice a day) operated type, sufficient storage capacity to hold the grit between intervals of grit elevation should be provided.
+5.6.2.7. Design Data
+The basic data essential for a rational approach to the design of grit chambers are hourly variations of sewage flow and typical values for minimum, average and peak flows. Since the grit chamber is designed for peak flows and the flow through velocity is maintained constant within the range of flow, successful design and operation of grit chamber calls for a fairly, accurate estimation of the flows. The quantity and quality of grit varies from sewage to sewage. Data relating to these two factors is very useful in proper design of grit collecting, elevating and washing mechanisms. In the absence of specific data, grit content may be taken as 0.05 to 0.15 m*/million litres for sewage and 0.06 to 0.12 for combined sewage. The quantity may increase three to four fold during peak flow hours, which may last for 1 to 2 hours.
+5.6.2.7.1. Generic Design of Grit Chambers
+5.6.2.7.1.1 Settling Velocity
+Grit chamber may be designed on a rational basis by considering it as a sedimentation basin. The grit particles are treated as discrete particles settling with their own settling velocities. The settling velocity is governed by the size and specific gravity of the grit particles to be separated and the viscosity of the sewage. The minimum size of the grit to be removed is 0.20 mm although 0.10 to 0.15 mm is preferred for conditions where considerable amount of ash is likely to be carried in the sewage. The specific gravity of the grit may be as low as 2.4, but for design purposes a value of 2.65 is used. The settling velocity of discrete particles can be determined using the appropriate equation depending upon the Reynolds number,
+1. Stoke’s Law
+2 V _ 8 (Ps-P -p)yd (5.4) *“ 18 poy
+or
+> 2 =2/5, ye rr
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+A. These standards shall be applicable only if such sewer leads to a secondary treatment including biological treatment system; otherwise the discharge into sewers shall be treated as discharge into inland surface waters.
+. All efforts should be made to remove colour & unpleasant odour as far as practicable. DW
+. For process wastewater 100 mg/l
+7m UO
+. For cooling water effluent 10% above total suspended matter of influent.
+. Shall pass 850 micron IS Sieve
+. Floatable solids max. 3 mm
+. Settleable solids max. 850 microns oOo
+ZT . Shall not exceed 5°C above the receiving water temperature
+90 % survival of fish after 96 hours in 100 % effluent
+J. Desirable
+K. Maximum permissible
+Source: The Environment (Protection) Rules, 1986 in http://cpcb.nic.in/GeneralStandards.pdf
+In respect of standards specific for treated sewage discharge into surface waters, the values of BOD not exceeding 20 mg/L and SS not exceeding 30 mg/L have been of historical origin. However, this manual recommends the guidelines for treated sewage if discharged into such surface waters used as a source of drinking water as (1) BOD not exceeding 10 mg/L, (2) SS not exceeding 10 mg/L, (3) Total Nitrogen as N not exceeding 10 mg/L, (4) Dissolved Phosphorous as P not exceeding 2 mg/L and (5) Faecal coliforms not exceeding 230 MPN / 100 ml. More details of these can be seen in Table 5-20.
+5.1.1 Recommended Exclusive Discharge Guidelines
+The recommended guidelines for treated sewage discharge into surface water which after some travel may be used as a source of drinking are mentioned in Table 5-20.
+5.1.2 Process of Biological Sewage Treatment
+Biological sewage treatment is a process where biological organisms are cultured and allowed to consume the organic matter and multiply their population. This is by a process where the organisms secrete enzymes through their cell walls; and these enzymes solubilize the organic matter and the solution is drawn back into the organisms again through their cell wall. This is the food. The organisms grow and multiply by a process called binary fission whereby each organism splits into two complete new organisms. This is called metabolism. The multiplied organisms are settled out and the clear treated sewage is free from the organic matter. The metabolism can be by (a) aerobic organisms needing oxygen like human beings or (b) anaerobic organisms that do not need oxygen. The pathways are shown in Figure 5.1 and Figure 5.2 overleaf.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+where,
+Vi: Settling velocity, m/s
+g: Acceleration due to gravity, mis?
+p: Mass density of grit particle, kg/m?
+p: Mass density of liquid, kg/m?
+d: Size of the particle, m
+V: Kinematic viscosity of sewage, m/s
+S,: Specific gravity of grit particle, dimensionless
+Stoke’s law holds good for Reynolds number R below 1.0;
+R=V,d/v
+For grit particles of specific gravity of 2.65 and liquid temperature at 10 degree;
+v=1.01«10%m?/s
+This corresponds to particles of size less than 0.1 mm. The flow conditions are laminar where viscous forces dominate over inertial forces.
+2. Transition Law
+The design of grit chamber is based on removal of grit particles with minimum size of 0.2 mm or 0.15 mm and therefore Stoke’s Law is not applicable to determine the settling velocity of the grit particles for design purposes.
+The settling velocity of a discrete particle is given by the general equation
+4.8 @"P) g (5.5) 27 3Cp P
+Where Cy is the Newton coefficient of Drag which is a function of Reynolds number. The transition flow conditions hold when Reynolds number is between 1 and 1,000. In this range, Cy can be approximated by
+C 18.5 18.5 D~ p06 7, 7\ 06 (5.6) R | Vd | Lv J
+Substituting the value of Cy in equation (5.6) and simplifying
+. ane 6..-0. 714 v, =[0.70 (S,-Dd"*v al (5.7)
+The settling velocity of grit particles in the transition zone is also calculated by the Hazen’s modified formula
+37 + 70 V, = 60.6/8, —Ld 5 = 00.6.8, — La 100 (5.8)
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Where d in equation (5.8) is in cm and T is the temperature in degree Centigrade and Vs in cm/s.
+The settling velocity of grit particles in the range of 0.1 mm and 1mm can be determined using equation (5.7) and this equation or its approximate empirical form of equation (5.8) should be used in design of grit chambers which are designed to remove particles of size 0.15 mm or 0.2 mm.
+3. Newton’s Law
+When the particle size increases beyond 1 mm and Reynolds number beyond 1,000, the Newton coefficient drag Cy assumes a constant value of 0.4 and the following equation can be used to determine the settling velocity of grit particles.
+V, =[3.32(8, -Dd f° (5.9)
+5.6.2.7.1.2 Surface Overflow Rate
+Efficiency of an ideal settling basin is expressed as the ratio of the settling velocity of the particles to be removed (V,) to the surface overflow rate (V,)-
+n= Ve (5.10) Vi,
+Where Vo is defined as the ratio of flow of sewage to be treated in an ideal settling tank to the plan area of the tank, i.e., Q/A. It is equal to the settling velocity of those particles which will be 100% removed in an ideal settling tank.
+In an ideal settling basin, all particles having settling velocity, Vs 2 Vo are completely removed. However, particles having settling velocity, Vs < Vo are removed in proportion to the ratio of V, to V..
+Table 5.6 gives settling velocity of different size particles of specific gravity 2.65 (inorganic grit particles) and corresponding surface overflow rates for 100% removal of these particles based on Equation (5.8).
+Though the different settling patterns occur as described here, for purpose of preparing DPRs, the discreet settling alone shall be considered to simplify the computations and the criteria is shown in Table 5.6.
+Table 5.6 Settling velocities and surface overflow rates for ideal grit chamber at 10°C
+Settling velocity m/s, Surface Overflow rate m® / d /m? Diameter of Particles, mm | 0.20 | 0.45
+Source: CPHEEO, 1993
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+However, the behaviour of a real grit chamber departs significantly from that of the ideal settling basin due to turbulence and short-circuiting resulting from eddy, wind and density currents. Hence, the surface overflow rates (SOR) should be diminished to account for the basin performance. Following equation could be used to determine the SOR for a real basin for a given efficiency of grit removal and basin performance.
+1 n=l-|[l+ nV, (0/A)ta (6.11)
+where,
+n: Desired efficiency of removal of grit particle
+Vi: Settling velocity of minimum size of grit particle to be removed
+Q/A: Design surface over flow rate applicable for grit chamber to be designed
+n: An index which is a measure of the basin performance.
+The values of n are 1/8, 1/4, 1/2 and 1 for very good, good, poor and very poor performance. It can be seen that the design surface overflow rate will be 66.67%, 58.8%, 50% and 33.3% of the settling velocity of the grit particles to be removed to achieve 75% removal efficiency in grit chamber with very good, good, poor and very poor tank performance respectively. In practice, values of two thirds to one half are used in design depending upon the type of the grit chamber.
+5.6.2.7.1.3 Detention Period
+Once the area is calculated surface overflow rate and the liquid depth is ascertained from the equipment manufacturer, the resulting volume and hence detention time at average flow shall be checked up as not to exceed 60 seconds.
+5.6.2.7.1.4 Bottom Scour and Flow through Velocity
+Bottom scour is an important factor affecting grit chamber efficiency and the scouring process itself determines the optimum velocity of flow through the unit. This may be explained by the fact that there is a critical velocity of flow (V,) beyond which particles of a certain size and density once settled, may be again placed in motion and reintroduced into the stream of flow. The critical velocity for scour may be calculated from modified Shields’ formula:
+V,=K,.Jg(S, -—Dd
+(5.12)
+where K, = 3 to 4.5. A value of 4.0 is usually adopted for grit particles.
+For a grit particle size of 0.2 mm, the formula gives critical velocity values of 17.1 to 25.6 cm/sec. In actual practice; a horizontal velocity of flow of 15 to 30 cm/sec is used at peak flows. The horizontal velocity of flow should be maintained constant at other flow rates also to ensure that only organic solids and not the grit are scoured from the bottom. Bottom scour is an important factor particularly affecting the grit chamber efficiency. Design example of velocity controlled grit chamber and detritors are shown in Appendix A.5.7 andA 5.8
+5-42
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.6.2.7.2 Specific Design of Recent Devices
+Their design criteria are generally as per the chosen manufacturer’s design standards.
+5.6.2.7.3 Velocity Control Devices for Grit Channels
+In earlier days, velocity controlled grit chambers were used which needed constant velocities at all depths of flow and for this purpose, devices as proportional weir and Sutro weirs were used downstream. Numerous devices have been designed in an attempt to maintain a constant horizontal velocity of flow through grit chambers in the recommended range of 15 to 30 cm/sec. A variation of 5 to 10% above and below the desired velocity is permitted. Multiple channels with the total capacity to carry the maximum flow are to be adopted.
+A satisfactory method of controlling the velocity of flow through the grit channels is by using a control section at the end of the channel, This varies the cross sectional area of flow in the section in direct proportion to the flow.
+As for example, for a flow of 5 cum/s the cross-sectional area of flow should be 5 m2 and when flow decreases to 3 cum/s the cross-sectional area of flow should be reduced to 3 m2 to maintain the same velocity in the channel. Such control sections include proportional flow weirs, Sutro weirs and Parshall flumes. In practice, the Parshall flumes are commonly used.
+a) Proportional Flow Weir
+The proportional flow weir is a combination of a weir and an orifice as shown in Figure 5.30. It maintains a nearly constant velocity in the grit channels by varying the cross-sectional area of flow through the weir so that the depth is proportional to flow.
+DESIGN CREST
+Source: CPHEEO, 1993
+Figure 5.30 Proportional flow weir
+5-43
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The general equation for determining the flow through weir, Q is
+1, a O= cb,{2ag(H -3
+(5.13)
+where,
+Coefficient which is assumed 0.61 for symmetrical sharp-edge weirs.
+roeHM2a
+Dimension of weir usually assumed between 25 mm and 50 mm
+Base width of the weir
+Depth of flow
+To determine the shape of the curve forming the outer edges of the cut portion, the following equation of curve forming the edge of the weir may be used.
+f 4 > \ BY ei fi | (6.14) =\ n a ) x=— 7
+where,
+xX: Weir width at liquid surface
+Y: Liquid depth
+The weir shall be set from 100 mm to 300 mm above the bottom of grit chamber to provide grit storage or for operation of mechanical grit clearing.
+The weir should also be set at such an elevation as to provide a free fall into the outlet channel as it cannot function under submerged conditions. Each grit chamber should be provided with a separate control weir. An installation is shown in Figure 5.31.
+
+Figure 5.31 Typical Installation of proportional flow weir.
+Photo at left is view from the grit channel side. Photo at right is the outlet from the weir showing the graduated readings at various depths of flows
+Source-Dr Absar Kazmi, Training Course by Department of Civil Engineering, IIT Roorkee
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+b) Sutro Weir
+The Sutro-weir is a half proportional flow weir cut symmetrically and centrally along the vertical axis as illustrated in Figure 5.32. The orifice has a straight horizontal bottom forming the weir.
+
+Source: CPHEEO, 1993
+Figure 5.32 Sutro weir
+Grit removal from these channels is normally carried out by suction pumps mounted on a bridge travelling the full length in both forward and return directions.
+The suction end of these pumps has a hose suspended into the sewage in the channel. They discharge through a header into a channel built along the side of the grit channel. Most often, the suction fails and the grit is not removed. Hence, these mechanized grit removal systems and the velocity controlled long grit channels are proposed to be phased out.
+5.6.2.8 Flow Measurement
+Flow measurement is invariably to be provided for at the downstream of the grit removal facilities. The Parshall flume is normally used.
+5.6.2.8.1 Parshall Flume
+A Parshall flume is an open constricted channel, which can be used both as a measuring device and also as a velocity control device. It is more commonly used for the latter purpose in downstream of grit chambers.
+The flume has a distinct advantage over the proportional flow weir, as it involves negligible headloss and can work under submerged conditions up to certain limits as in Figure 5.33 overleaf.
+The limits of submergence are 50% in case of 150 mm throat width and 70% for wide throat widths up to 1 mas in Table 5.7 overleaf.
+Another advantage is that one control section can be installed after the exit channel of a number of parallel grit chambers. to measure the total flows through all the grit channels.
+5-45
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+TZZZIZL ZI ZI Z I a ar, a a ar,
+LONGITUDINAL SECTION
+Source: CPHEEO, 1993
+Figure 5.33 Dimensions for Parshall flume
+Table 5.7 Dimensions of Parshall flume (mm)
+F low range ( Q pit Cees pw [a peo |e pee | wo po | oo 50 [0 [om | wo os | om | wo | ow | | 0 P-as as [cs [aso | 7s | sos | mo | ro | os | 10 Faro | wf [a2 | om | oor | ooo | om | 7 | a mae [oe frre wows [oe [a | 250-360 | -350 | 1500 | | 1472 | 1 | 1188 | 350- 500 1650 | 1619 = 1547 a elaleaiatetetate [700350 [1m | e100 | ze [e100 | as | con | wo | 7 | as Tesoon [aan | 2100 | 25s [arn | au | con | wo | 75 | 2s
+For average flow and peak factors, see earlier sections
+++ Value should be equal to 1.5 x (Qmax) 1/3 but not less than those shown in the Table
++++ For higher values of B (than shown in the table), the values of D also to be increased to keep D/B ratio same as in table
+Sou rce: CPHEEO, 1993
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The flume is also self cleansing and there is no problem of clogging. As the Parshall flume is a rectangular control section, the grit chamber above it must be designed to approach a parabolic cross section. However, a rectangular section with a trapezoidal bottom may be used with a Parshall flume in which case the variations in velocity at maximum and minimum flow conditions from the designed velocity of flow should be within permissible limits as given by the following equations.
+3 O= 2264 WH, a (5.15)
+D+Z=11H, (5.16)
+D+Z=11H,
+and
+/ \ 243 zl rain -| -Z Dri, \. 226417 Devs ~y 5 \ 2/3 : | Qrvee - | 27 \ 22647 } (5.17)
+3 \ 2/3 _ | 22647 7 (5.18)
+ae ~ 1000D,,.../, es (5.19)
+or
+_——— Qrvie 1000 Dain Minin 5.20 0 (5.20) 1000bD
+_——— Qrvie 1000 Dain Minin
+0 1000bD
+(5.21)
+where,
+Q: Rate of flow in Ips
+Qmin : Minimum rate of flow in Ips
+Qmax : Maximum rate of flow in Ips
+W: Throat width in m
+HA: Depth of flow in upstream leg of the flume at one third point in m
+Z Constant in m
+D: Depth of flow in grit chamber in m
+b Width of grit chamber in m
+V Velocity of flow in m/s at particular depth of flow
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Recommended throat widths for different ranges of flow along with the dimensions of the various dimensions of the flume for the different throat widths are given in Table 5.7 which should be strictly adhered to. A typical example is shown in Appendix A.5.9. A typical Parshall flume installation is shown in Figure 5.34
+_ A Parshall flume in use showing the ultrasonic level measurement equipment mounted over the flume at the throat. Source-Dr Absar Kazmi, Training Course by Department of Civil Engineering, IIT Roorkee
+Figure 5.34 Typical Parshall Flume Installation
+5.6.2.8.2 Number of Units
+In case of manually cleaned grit chambers at least two units should be provided. All mechanically cleaned units should be provided with a manually cleaned unit as standby.
+5.6.2.8.3. Dimensions of Each Unit
+The surface areas required for each unit is worked out based on the overflow rate. In case of mechanized grit chambers, the plan dimension and liquid depth shall be readjusted to suit the standard sizes of the mechanical equipment. Additional depth for storage of grit between intervals of cleaning shall be provided depending on the interval of cleaning. A free board of 150 mm to 300 mm shall be provided. Bottom slopes are based on the type of scraper mechanism used.
+5.6.2.8.4 Loss of Head
+Loss of head in a grit chamber varies from 0.06 m to 0.6 m depending on the device adopted for velocity control in velocity controlled grit chambers. In mechanized units, the free fall over the exit weir shall not be less than 200 mm at peak flow.
+5.6.2.9 Disposal of Grit
+Clean grit is characterized by the lack of odours. Washed grit may resemble particles of sand and gravel, interspersed with particles of egg-shell, and other similar relatively inert materials from the households. Grit washing mechanism has to be included whenever the detention time is more and flow through velocity is less. Unless washed, it may contain considerable amount of organic matter. This becomes an attraction to rodents and insects and is unsightly and odorous. The grit may be disposed of by dumping or burying or by sanitary landfill. The ultimate method used however depends upon the quantity and characteristics of the grit, availability of land for dumping, filling, or burial. In general, unless grit is washed, provision for burial should be made.
+5-48
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.6.2.10 Choice of Unit
+The square detritor offers perhaps the reasonable preferred combination of (a) mechanical degritting, (6) mechanical grit washing, (c) minimum head loss, (d) grit delivery at a required elevation to stationed trucks beneath it, (e) slow moving central drive and grit classifiers with minimum wear and tear and (f) all these without the need for manual labour to handle the grit. The grit classifier drive system is to be preferred in mild steel appropriately coated as compared to cast iron cam drives because these cast iron parts will need long intervals to be sent back to the foundry for repairs. Here again, the classifiers can be either the screw or the to & fro raker.
+The screw type will need a factory made stainless steel trough to match the screw profile. It has the advantage of a flappable semi cylindrical hinged cover and preventing odours and insects around it and protection in rains. The raker type can be accommodated in ordinary masonry channel. Their choice is a matter of preference by the user agency.
+5.6.3. Flow Equalization
+The design criteria given in the manual for the treatment portion are based on the DWF. There is no need to make changes to these for peak flows. The necessary adjustments are in-built in these design criteria.
+However, when the peak factor exceeds 3 by a wide margin, it is advisable to equalize the sewage flow before feeding to the STP units. This can be either by inline equalization tank or side stream flow balancing tank depending on the volume of the raw sewage flow. The illustrations in Section 3.18 using side stream leaping weirs or floor level leaping weirs can be used to allow the average flow to go on to the STP and excess flows to spill into a balancing tank from where it can be supplemented by pumping during lean flow periods. However, the option of providing either the inline equalization tank or side stream flow balancing tank is decided based on the specific situation and cost economics. The volume of such equalization tanks are to be based on the mass diagram. An example for Chennai sewage conditions as measured in summer and monsoon seasons is illustrated as Appendix A.5.2.
+5.7 SETTLING
+5.7.1 General
+The words settling tanks, sedimentation tanks and clarifiers are used in various manuals and text books. All these mean the same. A more popularly used name is clarifiers. These are used to separate the suspended solids, which can settle by gravity when the sewage is held in a tank. If these suspended solids are discharged into water courses, they will result in sludge banks. If these are used for land disposal, it will lead to clogging of soil pores and uncontrolled organic loading.
+The primary clarifier is located after screens and grit chambers and reduces the organic load on secondary treatment units. It is used to remove (i) inorganic suspended solids or grit if it is not removed in grit chamber described earlier, (ii) Organic and residual inorganic solids, free oil and grease and other floating material and (iii) chemical flocs produced during chemical coagulation and flocculation.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+What happens to organic matter in Aerobic Biological Process?
+Suspended organic matter CO2, H20, NHs, . <S Energy, etc. Hydrolysis Ry Non- biodegradable E> Soluble Oxygen (1-1.42Y) Residual biomass puto-oxidation Ka i New heterotrophic CO2, H20, NHs, biodegradable % Microbial biomass 7 Energy, etc organic matter Oxygen (1.42Ka)
+Carbonaceous BOD is the sum of oxygen utilized during biooxidation of the organic matter and during auto oxidation of the microbial biomass
+ammonia nitrite nitrate Oxygen Oxygen (3.43 g/g) (1.14 g/g)
+Nitrogenous BOD is the sum oxygen utilized during nitrification of Ammoniacal-N to Nitrite-N and Nitrite-N to Nitrate-N
+Source: Dr. Akepati S. Reddy, Thapar Centre for Industrial Research & Development, Punjab
+Figure 5.1 Aerobic metabolism
+What happens to organic matter in Anaerobic Biological Process?
+Suspended organic matter CHs, H20, H2S, NHs, SS Ei , ote. Hydrolysis gS nergy, Oe Non- biodegradable 3 . Soluble organic @ @ ; a Residual biomass Now Bloak able New anaerobic ain biodegradable ®-* Microbial biomass CHs, H2O, NHs, organic matter
+Carbonaceous BOD is the sum of oxygen otherwise needed during bicoxi dation of organic matter
+ammonia ammonia ammonia
+CH, Methane gas is flammable and has calorific value, but cannot be bottled. H2S is hydrogen sulphide gas produced from sulphate of water and has smell of rotten egg. Also, H2S can form sulphurous / sulphuric acid, which is corrosive in nature.
+Source: Dr. Akepati S. Reddy, Thapar Centre for Industrial Research & Development, Punjab
+Figure 5.2 Anaerobic metabolism
+5-5
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Secondary clarifier is located after the biological reactor and is used to separate the bio-flocculated solids or bioflocs of biological reactors. In some cases where two stage bio reactors are used, the clarifiers after the first stage of bioreactor is referred to as intermediate clarifiers.
+Septic tanks, Imhoff tanks and clarigester are combination units where digestion of organic matter and settling are combined in the same unit and is meant for small installations.
+Settling also occurs in waste stabilization ponds and facultative aerated lagoons. However, the settled organic matter is stabilized in the pond itself and no separate unit is provided.
+5.7.2 Characteristics of Settleable Solids
+The settleable solids to be removed in primary or secondary clarifiers are mainly organic and flocculent in nature. These are either dispersed or flocculated. Their specific gravity varies from 1.01 to 1.02. The bulk of the finely divided organic solids reaching primary clarifiers are low specific gravity solids which are incompletely flocculated but are susceptible to flocculation. Flocculation occurs within primary clarifiers due to eddying motion of the fluid. The aggregation becomes more complete as the sewage is detained for longer periods (hydraulic residence time) in these tanks. However, the rate of flocculation rapidly decreases as the detention period is increased beyond certain values. Hence prolonged detention periods are not productive and in fact may be counter productive by inducing septic conditions and generation of sulphide gas.
+5.7.3 Types of Settling
+Mainly , four categories of settling occur, depending on the tendency of particles to interact and their concentration. These settling types are (i) Discrete settling (ii) Flocculent settling (iii) Hindered or zone settling (iv) Compression.
+5.7.3.1 Discrete Settling
+Discrete particles do not change their size, shape or mass during settling. Grit in sewage behaves like discrete particles. The settling velocity of discrete particles is determinable using Stokes or Transition law. Organic solids in raw sewage and bioflocs in biologically treated sewage cannot be considered as discrete particles and hence Stoke’s law is not applicable for these particles.
+5.7.3.2 Flocculent Settling
+Flocculent particles coalesce during settling, increasing the mass of particles and settle faster. Flocculent settling refers to settling of flocculent particles of low concentration usually less than 1000 mg/l. The degree of flocculation depends on the contact opportunities, which in turn are affected by the surface overflow rate, the depth of the basin, the concentration of the particles, the range of particle sizes and the velocity gradients in the system. No adequate mathematical equation exists to describe flocculent settling and therefore, overflow rates to achieve a given removal efficiency are determined using data obtained from settling column studies. The removal of raw sewage organic suspended solids in primary settling tanks, settling of chemical flocs in settling tanks and of bioflocs in the upper portion of secondary sedimentation tanks are examples of flocculent settling.
+5 - 50
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.7.3.3. Hindered or Zone Settling
+When concentration of flocculent particles is in intermediate range, they are close enough together so that their velocity fields overlap causing hindered settling. The settling of particles results in significant upward displacement of water. The particles maintain their relative positions with respect to each other and the whole mass of particles settles as a unit or zone. This type of settling is applicable to concentrated suspensions found in secondary settling basins following activated sludge units. In the hindered settling zone, the concentration of particles increases from top to bottom leading to thickening of the settled particles at the bottom. Such secondary clarifiers where zone settling occurs are designed based on solids loading for the given area of the water surface. The required loading rate can be determined by conducting settling column analysis in the laboratory. However, the values of best design are readily given in this manual in section 5.7.
+5.7.3.4 Compression
+In compression zone, the concentration of particles becomes so high that particles are in physical contact with each other, the lower layers supporting the weight of upper layers. Consequently, any further settling’ results due to compression of the whole structure of particles and accompanied by squeezing out of water from the pores between the solid particles. This settling phenomenon occurs at the bottom of deep sludge mass, such as in the bottom of secondary clarifiers following secondary biological treatment and in tanks used for thickening of sludge.
+5.7.4 Design Considerations
+5.7.4.1 Factors Influencing Design
+Several factors such as flow variations, density currents, solids concentration, solids loading, area, detention time and overflow rate influence the design and performance of clarifiers. In the design of some plants, only a few of these factors may have significant effect on performance while in others, all of them may play an important role. Clarifiers are designed for average flow conditions. Hence, during peak flow periods, the detention period gets reduced with increase in the overflow rate and consequent overloading for a short period. If hourly flow variations are wide, a flow equalization tank will be useful before the treatment units so that uniform hydraulic loading is possible.
+5.7.4.2 Design Criteria
+The design criteria shall consist of surface loading rate, solids loading rate, weir overflow rate and side water depth.
+5.7.4.2.1. Surface Loading Rate
+This represents the hydraulic loading per unit surface area of tank in unit time expressed as m°/d/m? and must be checked, both, for average flow and peak flow.
+5.7.4.2.2 Solids Loading Rate
+The solids loading rate is an important decision variable for the design of secondary clarifier which settles the bio-flocculated solids. It is expressed as kg SS/d/m*?.
+5-51
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The settled and separated organisms are again put through aerobic or anaerobic processes where their own protoplasm is the reserve food and is referred to as aerobic digestion or anaerobic digestion. The anaerobic digestion is preferred as it yields valuable methane gas, as a source of thermal energy to generate electricity. The digested remains are referred to as digested sludge and can be disposed off as soil filler.
+There is also another process of treatment known as facultative where both the aerobic and anaerobic processes occur simultaneously. This is confined to stabilization ponds where the upper portion is aerobic and the settled sludge undergoes anaerobic process at the pond bottom as in Figure 5.3.
+3€ SUNLIGHT CREE cor AEROBIC RAW WASTES O2 CO2 + NH3 + PO4 EFFLUENT + ALGAL SEPTLEARE FACULTATIVE & BACTERIAL CELLS NEW CELLS DEAD SETTLED SLUDGE CELLS 7 ANAEROBIC 7 MICROBES CONDITION ORGANIC ORGANICS ACIDS ETC. CH4 + CO2 + NH3
+Source: CPHEEO, 1993
+Figure 5.3 Facultative Metabolism
+The digested organisms are removed once in many years when it reaches about 30 % of the liquid height of the pond and are disposed of as soil filler in the dry summer months.
+There are also shallow ponds which are fully aerobic and deep ponds which are fully anaerobic.
+5.1.3 Design Sewage Flow
+Once the DPR is approved, it takes about three to four years to complete the construction. This completed year is referred to as the base year. Hence, the design population and design volume of sewage shall be taken as the values in the base year.
+5.1.4 Raw Sewage Characteristics
+5.1.4.1 Determination of Influent Raw Sewage Quality
+The value of BOD may vary from place to place due to various prevailing socio-economic conditions, etc. The values may be ascertained for the specific situation with suitable documented justification with laboratory analysis data based on the following procedure.
+5-6
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The raw sewage characteristics are a function of level of water supply and per capita pollution load. Thus, the level of water supply plays a major role in deciding the concentration of pollutants. Other significant factors are settlement and decomposition in sewers under warm weather conditions, partially decomposed sewage from septic tanks, lifestyle of the population, etc. The best way to ascertain the sewage characteristics is to conduct the composite sampling once a week for diurnal variation on hourly basis from the nearby existing sewage outfall or drain.
+Considering a four-week month, three samples are to be taken on weekdays, whereas the fourth sample is to be taken on an off day i.e. Sunday.
+Sampling for water quality should be conducted for at least one month during dry weather to assess pollution load quantitatively and qualitatively.
+The samples should be analyzed for the following parameters;
+pH, Temperature, Colour, Odour, Alkalinity, TSS, Volatile SS, BOD (Total & Filtered), COD (Total and Filtered), Nitrogen (NH3, TKN, NO3), Phosphorus (Ortho-P & T-P), Total Coliforms and Faecal Coliforms, TDS, Chloride, Sulphates, Heavy Metals (if there is a chance of industrial contamination)
+The results arising from these analyses shall be adopted with the approval of the competent authority. In the absence of drain or outfall, the Table 5.4 can be referred for new developments for 135 L/cap /day rate of water supply. Depending on the rate of water supply the concentrations can be forecast. Based on the raw sewage quality monitoring experiences, the following typical concentrations can be taken for design purpose for 135 L/Cap /day water supply.
+Table 5.4 Concentration of various parameters in the absence of drain or outfall
+Per capita water Sewage Concen- Item contribution supply Generation tration (g/c/d) (L/c/d) 80 % of (3) (mg/L) (1) (2) (3) (4) (5) BOD 27.0 135 108 250.0 CoD 45.9 135 108 425.0 TSS 40.5 135 108 375.0 VSS 28.4 135 108 262.5 Total Nitrogen 5.4 135 108 50.0 Organic Nitrogen 1.4 135 108 12.5 Ammonia Nitrogen 3.5 135 108 32.5 Nitrate Nitrogen 0.5 135 108 5.0 Total Phosphorus 0.8 135 108 7.1 Ortho Phosphorous 0.5 135 108 5.0
+Illustration BOD = 27 *1000 (mg) / 135 X 0.8 (litres) = 250 mg/L
+5-7
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The Table 5.1 in the manual is retained as a historical value and the Table 5-4 will be followed for the design of biological STPs.
+The main reasons for condensing the parameters in the Table 5-4 are
+(a) there is a need for listing briefly the parameters of direct relevance to biological treatment processes for BOD removal.
+(b) the parameters like total organic carbon, grit, grease, alkalinity chlorides, nitrite, nitrate, potassium are not influencing the biological treatment processes for BOD removal and
+(c) the fact that the reduction or elimination of the organisms like coliforms, streptococci, salmonella, protozoa, helminths and virus in these biological treatment processes are incidental and are not specifically designed for.
+In general, the required ratio of BOD:N:P is as follows
+For aerobic process, BOD:N:P is 100:5:1
+For anaerobic process, BOD:N:P is 300:5:1
+If the N and P is less, these are artificially added by making a solution of appropriate fertilizers and adding to the raw sewage.
+5.2 UNIT OPERATIONS IN BIOLOGICAL TREATMENT
+The treatment processes are already explained in Section 5.1. The physical activities used to implement the processes are called unit operations. For example, the physical processes of screening, grit (Sand) and suspended solids being settled out are together referred to as primary treatment. The metabolic process is called secondary treatment. Unit operation means the physical activity. For example, simple settling of raw sewage is carried out in primary clarifiers. Pumping air into the sewage for supplying oxygen to the aerobic metabolism is called aeration. Settling of the microorganisms after aeration is carried out in secondary clarifiers. The concentration of settled out organics and microorganisms from primary settling or secondary settling or both together is carried out in sludge thickeners. The anaerobic metabolism of thickened sludge is carried out in sludge digesters. The general sequence is shown in Figure 5.4 and Figure 5.5 overleaf.
+5.3 SECONDARY BIOLOGICAL TREATMENT PROCESS
+5.3.1 Aerobic Treatment Process
+The following treatment processes as also cited in the advisory issued by the Ministry of Urban Development in March-2012 titled “Recent Trends in Technologies in Sewage Treatment” fall under the classification of aerobic treatment
+« Activated Sludge Process (ASP)
+* Sequencing Batch Reactor (SBR)
+* Moving Bed Bio Reactor (MBBR) / Fluidized Aerobic Bioreactor (FAB)
+« Membrane Bio Reactor (MBR)
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+PRIMARY SECONDARY TREATMENT TREATMENT OPERATION SCREENING GRIT REMOVAL PRIMARY BIOLOGICAL OXIDATION SECONDARY OR PROCESS SETTLING AND SYNTHESIS SETTLING THICKENER TO SLUDGE HANDLING & DISPOSAL BY-PRODUCT SCREENING GRIT PRIMARY SECONDARY SLUDGE (CH, CO2) SLUDGE
+UNIT
+Source: CPHEEO, 1993
+Figure 5.4. Unit operations in aerobic mechanized biochemical sewage treatment process (Secondary Treatment can also be extended aeration and without digester)
+ANAEROBIC GRIT REDUCTION SCREENING REMOVAL & SYNTHESIS SETTLING ee = RAW GRIT } | TREATED — post bo me WASTE cee CHAMBER “a WASTE TREATMENT WATER Linas _] WATER 1. ANAEROBIC FILTER 2. ANAEROBIC RBC 3. FLUID BED SMAR 4. UASBR
+Source: CPHEEO, 1993
+Figure 5.5 Process flow sheet of conventional anaerobic sewage treatment
+* BIOFOR - Biological Filtration and Oxygenated Reactor (BIOFOR)
+* High Rate Activated Sludge BIOFOR-F Technology
+* Submerged Aeration Fixed Film (SAFF) Technology
+* Fixed Bed Biofilm Activated Sludge Process (FBAS)
+* Fixed media like Rotating Biological Contactor (RBC)
+* Oxidation ditch (O D)
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES 5.1 GENERAL
+5.1 GENERAL
+Sewage is 99 % water carrying domestic wastes originating in kitchen, bathing, laundry, urine and night soil. A portion of these goes into solution. The remaining goes into colloidal or suspended stages. It also contains salts used in cooking, sweat, bathing, laundry and urine. It also contains waterborne pathogenic organisms from the night soil of already infected persons. The concentrations are mentioned in Table 5.1
+Table 5.1 Contribution of human wastes in grams per capita per day
+Parameters Range 1 | Biochemical oxygen demand, BOD 45-54 2 | Chemical oxygen demand, COD 1.6-1.9 times BOD 3 | Total organic carbon, TOC 0.6-1.0 times BOD 4 | Total solids, TS 170-220 5 | Suspended solids, SS 70-145 6 | Grit (inorganic,0.2 mm and above) 5-15 Grease 10-30 Alkalinity as calcium carbonate (CaCO;) 20-30 3 Chlorides 4-8 10 | Total nitrogen N 6-12 Organic nitrogen ~0.4 total N 12 | Free ammonia ~0.6 total N 13 | Nitrate ~0.0-0.5 total N 14 | Total phosphorus ~0.6-4.5 15 | Organic phosphorus ~0.3 total P 16 | Inorganic(ortho- and poly-phosphates) ~0.7 total P Potassium(as potassium oxide K20) 2.0-6.0 Microorganisms in 100 ml of sewage 18 | Total bacteria 10°-10" | 22 | Protozoan cysts Up to 10° | 19 | Coliforms | 10°10 | 23 | Helminthiceggs | Up to 10° 20 | Faecal streptococci | 10°-10° 24 | Virus (plaque forming units) | 107-104 21 | Salmonella | 10'-10* | | |
+Typhosa
+Source: Arceivala, 2000
+Note:
+1. The wastewater from toilets is usually referred to as black water and the rest of the wastewater from all other activities is referred to as grey water.
+2. As already cited in chapter 1, about 12.6 % of population are still not having toilets and practice open defecation. Their grey water somehow gets into sewers by way of open drains discharging into sewers.
+3. Thus, the BOD of raw sewage has to be foreseen realistically because this dictates the cost of the STP almost pro-rata. continued in next page
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+4. The difference between total solids and suspended solids is the dissolved solids. When calculating its concentration, the dissolved solids in the freshwater used by the ULB must be added to arrive at the values in raw sewage.
+5. The raw sewage pH generally ranges between 6.8 to 8.0 depending on raw water quality.
+6. The major nitrogen compound in domestic waste is urea CO(NH,),, which is readily hydrolyzed to os ammonia (NH,) and carbon dioxide (CO,) by the enzyme urease present in sewage. Hence, NH, constitutes the major fraction of total nitrogen in domestic sewage.
+When the treated sewage is discharged into the rivers, the ratio of the respective flows decides the concentration of these parameters in the blended river water. The quality of surface waters for specified uses are shown in Table 5.2
+Table 5.2 Use based classification of surface waters in India (All values are in mg/I unless otherwise specified therein)
+Class | Designated best use Criteria Limits Drinking water source pH Somes a__| Without conventional Dissolved Oxygen (D O) 6 or more treatment but after BOD 2 or less aieintocdan Total Coliform MPN / 100 mi 50 or less pH 6.5 to 8.5 B Outdoor bathing Dissolved Oxygen (D O) 5 or more (organized) BOD 3 or less Total Coliform MPN / 1000 ml 50 or less Drinking water source pH 6.5 to 8.5 Cc with conventional Dissolved Oxygen (D O) 4 or more treatment followed by | BOD 3 or less Giemvecton Total Coliform, MPN / 1000 ml 5000 or less 7 Swi lk pH 6.5 to 8.5 ropagation of wild life [-- D and fisheries Dissolved Oxygen (D O) 4 or more Free Ammonia 1.2 mg/l or less pH 6.0 to 8.5 Irrigation, industrial Electrical Conductivity, micro < 2250 E | cooling, and controlled | mhos/cm waste disposal Sodium Absorption Ratio (SAR) < 26 Boron <2 mg/l
+Source: The Environment (Protection) Rules, 1986 in http://cpcb.nic.in/GeneralStandards.pdf
+The objective of sewage treatment is to reduce the polluting substances to (a) the standards laid down by the Ministry of Environment and Forests (MoEF) of the Government of India (GOI) and these cannot be relaxed by the State Pollution Control Boards (PCB), but they can prescribe more stringent standards specific to the discharge environment and (b) the specified limits of faecal coliforms laid down by the National River Conservation Directorate (NRCD). These standards are compiled and presented in Table 5.3.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+Table 5.3 General standards for Discharge of Environmental Pollutants, Part A: Effluents as per Schedule VI of the Environmental (Protection) Rules 1986 and National River Conservation Directorate Guidelines for Faecal Coliforms, (Values in mg/l unless stated)
+Standards No Characteristics Surface | Sewers, | for. | Coastal Water A Irrigation| Areas 1 | Colour and odour (B) (B) (B) 2 |SS 100 600 200 | (C), (D) 3 | Particle size of SS (E) - - (F), (G) 4 | pH value 5.5 to 9.0 5 | Temperature (H) - - (H) 6 | Oil and grease 10 20 10 10 7 | Total residual chlorine 1.0 - - 1.0 8 | Ammoniacal nitrogen (as N) 50 50 : 50 9 | Total Kjeldahl Nitrogen, (TKN) (as N) 100 - - 100 10 | Free ammonia (as NH3) 5.0 - - 5.0 11 | Biochemical Oxygen Demand 30 350 100 100 12 | Chemical Oxygen Demand 250 - - 250 13 | Arsenic (as As) 0.2 14 | Mercury (as Hg) 0.01 0.01 - 0.01 15 | Lead (as Pb) 0.1 1.0 - 2.0 16 | Cadmium (as Cd) 2.0 1.0 - 2.0 17 | Hexavalent Chromium (as Cr 6+) 0.1 2.0 - 1.0 18 | Total Chromium (as Cr) 2.0 2.0 - 2.0 19 | Copper (as Cu) 3.0 3.0 - 3.0 20 | Zinc (as Zn) 5.0 15.0 - 15.0 21 | Selenium (as Se) 0.05 0.05 - 0.05 22 | Nickel (as Ni) 3.0 3.0 - 5.0 23 | Cyanide (as CN) 0.2 2.0 0.2 0.2 24 | Fluoride (as F) 2.0 15.0 - 15.0 25 | Dissolved phosphates (as P) 5.0 - - - 26 | Sulphide (as S) 2.0 - - 5.0 27 | Phenolic compounds (as CgHsOH) 1.0 5.0 - 5.0 Radioactive materials 28 | Alpha emitters, micro curie/L 10° 107 10° 10° Beta emitters, micro curie/L 10° 10° 107 10° 29 | Bio-assay test (I) 30 | Manganese (as Mn), 2.0 2.0 - 2.0 31 | Iron (as Fe), 3.0 3.0 - 3.0 32 | Vanadium (as V), 0.2 0.2 - 0.2 33 | Nitrate Nitrogen (as N), 10.0 - - 20.0 onto land into water
+34. | Faecal Coliform, MPN/100 ml for discharge
+(J) 1,000
+(K) (J) (K) 10,000 | 1,000 | 10,000
+Explanations of notations are given in next page
+5-3
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+A. These standards shall be applicable only if such sewer leads to a secondary treatment including biological treatment system; otherwise the discharge into sewers shall be treated as discharge into inland surface waters.
+. All efforts should be made to remove colour & unpleasant odour as far as practicable. DW
+. For process wastewater 100 mg/l
+7m UO
+. For cooling water effluent 10% above total suspended matter of influent.
+. Shall pass 850 micron IS Sieve
+. Floatable solids max. 3 mm
+. Settleable solids max. 850 microns oOo
+ZT . Shall not exceed 5°C above the receiving water temperature
+90 % survival of fish after 96 hours in 100 % effluent
+J. Desirable
+K. Maximum permissible
+Source: The Environment (Protection) Rules, 1986 in http://cpcb.nic.in/GeneralStandards.pdf
+In respect of standards specific for treated sewage discharge into surface waters, the values of BOD not exceeding 20 mg/L and SS not exceeding 30 mg/L have been of historical origin. However, this manual recommends the guidelines for treated sewage if discharged into such surface waters used as a source of drinking water as (1) BOD not exceeding 10 mg/L, (2) SS not exceeding 10 mg/L, (3) Total Nitrogen as N not exceeding 10 mg/L, (4) Dissolved Phosphorous as P not exceeding 2 mg/L and (5) Faecal coliforms not exceeding 230 MPN / 100 ml. More details of these can be seen in Table 5-20.
+5.1.1 Recommended Exclusive Discharge Guidelines
+The recommended guidelines for treated sewage discharge into surface water which after some travel may be used as a source of drinking are mentioned in Table 5-20.
+5.1.2 Process of Biological Sewage Treatment
+Biological sewage treatment is a process where biological organisms are cultured and allowed to consume the organic matter and multiply their population. This is by a process where the organisms secrete enzymes through their cell walls; and these enzymes solubilize the organic matter and the solution is drawn back into the organisms again through their cell wall. This is the food. The organisms grow and multiply by a process called binary fission whereby each organism splits into two complete new organisms. This is called metabolism. The multiplied organisms are settled out and the clear treated sewage is free from the organic matter. The metabolism can be by (a) aerobic organisms needing oxygen like human beings or (b) anaerobic organisms that do not need oxygen. The pathways are shown in Figure 5.1 and Figure 5.2 overleaf.
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+What happens to organic matter in Aerobic Biological Process?
+Suspended organic matter CO2, H20, NHs, . <S Energy, etc. Hydrolysis Ry Non- biodegradable E> Soluble Oxygen (1-1.42Y) Residual biomass puto-oxidation Ka i New heterotrophic CO2, H20, NHs, biodegradable % Microbial biomass 7 Energy, etc organic matter Oxygen (1.42Ka)
+Carbonaceous BOD is the sum of oxygen utilized during biooxidation of the organic matter and during auto oxidation of the microbial biomass
+ammonia nitrite nitrate Oxygen Oxygen (3.43 g/g) (1.14 g/g)
+Nitrogenous BOD is the sum oxygen utilized during nitrification of Ammoniacal-N to Nitrite-N and Nitrite-N to Nitrate-N
+Source: Dr. Akepati S. Reddy, Thapar Centre for Industrial Research & Development, Punjab
+Figure 5.1 Aerobic metabolism
+What happens to organic matter in Anaerobic Biological Process?
+Suspended organic matter CHs, H20, H2S, NHs, SS Ei , ote. Hydrolysis gS nergy, Oe Non- biodegradable 3 . Soluble organic @ @ ; a Residual biomass Now Bloak able New anaerobic ain biodegradable ®-* Microbial biomass CHs, H2O, NHs, organic matter
+Carbonaceous BOD is the sum of oxygen otherwise needed during bicoxi dation of organic matter
+ammonia ammonia ammonia
+CH, Methane gas is flammable and has calorific value, but cannot be bottled. H2S is hydrogen sulphide gas produced from sulphate of water and has smell of rotten egg. Also, H2S can form sulphurous / sulphuric acid, which is corrosive in nature.
+Source: Dr. Akepati S. Reddy, Thapar Centre for Industrial Research & Development, Punjab
+Figure 5.2 Anaerobic metabolism
+5-5
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The settled and separated organisms are again put through aerobic or anaerobic processes where their own protoplasm is the reserve food and is referred to as aerobic digestion or anaerobic digestion. The anaerobic digestion is preferred as it yields valuable methane gas, as a source of thermal energy to generate electricity. The digested remains are referred to as digested sludge and can be disposed off as soil filler.
+There is also another process of treatment known as facultative where both the aerobic and anaerobic processes occur simultaneously. This is confined to stabilization ponds where the upper portion is aerobic and the settled sludge undergoes anaerobic process at the pond bottom as in Figure 5.3.
+3€ SUNLIGHT CREE cor AEROBIC RAW WASTES O2 CO2 + NH3 + PO4 EFFLUENT + ALGAL SEPTLEARE FACULTATIVE & BACTERIAL CELLS NEW CELLS DEAD SETTLED SLUDGE CELLS 7 ANAEROBIC 7 MICROBES CONDITION ORGANIC ORGANICS ACIDS ETC. CH4 + CO2 + NH3
+Source: CPHEEO, 1993
+Figure 5.3 Facultative Metabolism
+The digested organisms are removed once in many years when it reaches about 30 % of the liquid height of the pond and are disposed of as soil filler in the dry summer months.
+There are also shallow ponds which are fully aerobic and deep ponds which are fully anaerobic.
+5.1.3 Design Sewage Flow
+Once the DPR is approved, it takes about three to four years to complete the construction. This completed year is referred to as the base year. Hence, the design population and design volume of sewage shall be taken as the values in the base year.
+5.1.4 Raw Sewage Characteristics
+5.1.4.1 Determination of Influent Raw Sewage Quality
+The value of BOD may vary from place to place due to various prevailing socio-economic conditions, etc. The values may be ascertained for the specific situation with suitable documented justification with laboratory analysis data based on the following procedure.
+5-6
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The raw sewage characteristics are a function of level of water supply and per capita pollution load. Thus, the level of water supply plays a major role in deciding the concentration of pollutants. Other significant factors are settlement and decomposition in sewers under warm weather conditions, partially decomposed sewage from septic tanks, lifestyle of the population, etc. The best way to ascertain the sewage characteristics is to conduct the composite sampling once a week for diurnal variation on hourly basis from the nearby existing sewage outfall or drain.
+Considering a four-week month, three samples are to be taken on weekdays, whereas the fourth sample is to be taken on an off day i.e. Sunday.
+Sampling for water quality should be conducted for at least one month during dry weather to assess pollution load quantitatively and qualitatively.
+The samples should be analyzed for the following parameters;
+pH, Temperature, Colour, Odour, Alkalinity, TSS, Volatile SS, BOD (Total & Filtered), COD (Total and Filtered), Nitrogen (NH3, TKN, NO3), Phosphorus (Ortho-P & T-P), Total Coliforms and Faecal Coliforms, TDS, Chloride, Sulphates, Heavy Metals (if there is a chance of industrial contamination)
+The results arising from these analyses shall be adopted with the approval of the competent authority. In the absence of drain or outfall, the Table 5.4 can be referred for new developments for 135 L/cap /day rate of water supply. Depending on the rate of water supply the concentrations can be forecast. Based on the raw sewage quality monitoring experiences, the following typical concentrations can be taken for design purpose for 135 L/Cap /day water supply.
+Table 5.4 Concentration of various parameters in the absence of drain or outfall
+Per capita water Sewage Concen- Item contribution supply Generation tration (g/c/d) (L/c/d) 80 % of (3) (mg/L) (1) (2) (3) (4) (5) BOD 27.0 135 108 250.0 CoD 45.9 135 108 425.0 TSS 40.5 135 108 375.0 VSS 28.4 135 108 262.5 Total Nitrogen 5.4 135 108 50.0 Organic Nitrogen 1.4 135 108 12.5 Ammonia Nitrogen 3.5 135 108 32.5 Nitrate Nitrogen 0.5 135 108 5.0 Total Phosphorus 0.8 135 108 7.1 Ortho Phosphorous 0.5 135 108 5.0
+Illustration BOD = 27 *1000 (mg) / 135 X 0.8 (litres) = 250 mg/L
+5-7
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+The Table 5.1 in the manual is retained as a historical value and the Table 5-4 will be followed for the design of biological STPs.
+The main reasons for condensing the parameters in the Table 5-4 are
+(a) there is a need for listing briefly the parameters of direct relevance to biological treatment processes for BOD removal.
+(b) the parameters like total organic carbon, grit, grease, alkalinity chlorides, nitrite, nitrate, potassium are not influencing the biological treatment processes for BOD removal and
+(c) the fact that the reduction or elimination of the organisms like coliforms, streptococci, salmonella, protozoa, helminths and virus in these biological treatment processes are incidental and are not specifically designed for.
+In general, the required ratio of BOD:N:P is as follows
+For aerobic process, BOD:N:P is 100:5:1
+For anaerobic process, BOD:N:P is 300:5:1
+If the N and P is less, these are artificially added by making a solution of appropriate fertilizers and adding to the raw sewage.
+5.2 UNIT OPERATIONS IN BIOLOGICAL TREATMENT
+The treatment processes are already explained in Section 5.1. The physical activities used to implement the processes are called unit operations. For example, the physical processes of screening, grit (Sand) and suspended solids being settled out are together referred to as primary treatment. The metabolic process is called secondary treatment. Unit operation means the physical activity. For example, simple settling of raw sewage is carried out in primary clarifiers. Pumping air into the sewage for supplying oxygen to the aerobic metabolism is called aeration. Settling of the microorganisms after aeration is carried out in secondary clarifiers. The concentration of settled out organics and microorganisms from primary settling or secondary settling or both together is carried out in sludge thickeners. The anaerobic metabolism of thickened sludge is carried out in sludge digesters. The general sequence is shown in Figure 5.4 and Figure 5.5 overleaf.
+5.3 SECONDARY BIOLOGICAL TREATMENT PROCESS
+5.3.1 Aerobic Treatment Process
+The following treatment processes as also cited in the advisory issued by the Ministry of Urban Development in March-2012 titled “Recent Trends in Technologies in Sewage Treatment” fall under the classification of aerobic treatment
+« Activated Sludge Process (ASP)
+* Sequencing Batch Reactor (SBR)
+* Moving Bed Bio Reactor (MBBR) / Fluidized Aerobic Bioreactor (FAB)
+« Membrane Bio Reactor (MBR)
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+PRIMARY SECONDARY TREATMENT TREATMENT OPERATION SCREENING GRIT REMOVAL PRIMARY BIOLOGICAL OXIDATION SECONDARY OR PROCESS SETTLING AND SYNTHESIS SETTLING THICKENER TO SLUDGE HANDLING & DISPOSAL BY-PRODUCT SCREENING GRIT PRIMARY SECONDARY SLUDGE (CH, CO2) SLUDGE
+UNIT
+Source: CPHEEO, 1993
+Figure 5.4. Unit operations in aerobic mechanized biochemical sewage treatment process (Secondary Treatment can also be extended aeration and without digester)
+ANAEROBIC GRIT REDUCTION SCREENING REMOVAL & SYNTHESIS SETTLING ee = RAW GRIT } | TREATED — post bo me WASTE cee CHAMBER “a WASTE TREATMENT WATER Linas _] WATER 1. ANAEROBIC FILTER 2. ANAEROBIC RBC 3. FLUID BED SMAR 4. UASBR
+Source: CPHEEO, 1993
+Figure 5.5 Process flow sheet of conventional anaerobic sewage treatment
+* BIOFOR - Biological Filtration and Oxygenated Reactor (BIOFOR)
+* High Rate Activated Sludge BIOFOR-F Technology
+* Submerged Aeration Fixed Film (SAFF) Technology
+* Fixed Bed Biofilm Activated Sludge Process (FBAS)
+* Fixed media like Rotating Biological Contactor (RBC)
+* Oxidation ditch (O D)
+
+Part A: Engineering
+CHAPTER 5: DESIGN AND CONSTRUCTION OF SEWAGE TREATMENT FACILITIES
+5.3.1.1 Activated Sludge Process
+There are two variations of this process namely,
+(a) the conventional process for removal of BOD and SS alone and
+(b) additionally incorporation of biological nitrification & denitrification for removal of nitrogen in the same process.
+Within the conventional process, there are other variations as in Figure 5.6. In the case of very small STPs bleeding excess sludge will be a hydraulic challenge and hence mixed liquor can be wasted intermittently.
+The conventional system represents the early development of the ASP which is more than 100 years old. (See Box No. 5.1 page 5-219, about Edward Ardern & William T. Lockett, the inventors)
+Over the years, several modifications to the conventional system have been developed to meet specific treatment objectives. In step aeration, settled sewage is introduced at several points along the tank length which produces a uniform oxygen demand throughout.
+In tapered aeration, air supply is tapered to match the needs from the deeding point of sewage to its exit from the aeration tank.
+Contact stabilization provides for reaeration of return activated sludge from the final clarifier, which allows a smaller aeration or contact tank.
+While conventional system maintains a plug flow hydraulic regime, completely mixed process aims at instantaneous mixing of the influent waste and return sludge with the-entire contents of the aeration tank.
+The extended aeration process employs low organic loading, long aeration time, high mixed liquor suspended solids (MLSS) concentration and low F/M. Because of long detention in the aeration tank / oxidation ditch, the MLSS undergo considerable endogenous respiration and get well stabilized and in these cases, the excess sludge does not require separate digestion and it can be directly dried on sand beds or dewatered in equipments. In addition, the excess sludge production is minimum in this case. The conventional system, the complete mix and the extended aeration have found wider acceptance.
+5.3.1.2 Fixed Media System
+The primary sedimentation is a pre-requirement in these applications. These are the older trickling filters with stone media and now use synthetic media such as inclined corrugated media placed in cube sized packs and the inclinations changed to opposite directions in successive layers.
+The applied sewage is distributed from the top of the media pack by a stationary or hydraulically driven reverse jet arms on opposite radii or rotated by a mechanical drive. This arrangement is needed to apply the sewage on the entire plan area uniformly. This sets up a hydraulic draft and allows the lighter gases of metabolism to escape upwards and fresh air to rush in at the bottom through open ports on the side walls at the floor.
+5-10

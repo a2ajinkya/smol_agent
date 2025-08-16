@@ -1,0 +1,45 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.13.15"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "a7263f2775aba7e3cf3c51c495120b6c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Enter the path to your .txt file:  /home/a2ajinkya/wsl_home/tools/cpheeo_json/chapter-4.json\n"
+        },
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Number of tokens in '/home/a2ajinkya/wsl_home/tools/cpheeo_json/chapter-4.json': 8294\n"
+        }
+      ]
+    },
+    {
+      "id": "YheR",
+      "code_hash": "1798fcaf9463337f8b97ee662a82113e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre style='font-size: 12px'>&#x27;.json&#x27;</pre>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

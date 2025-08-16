@@ -1,0 +1,858 @@
+{
+  "document": {
+    "title": "CHAPTER 4: DESIGN AND CONSTRUCTION OF SEWAGE PUMPING STATIONS AND SEWAGE PUMPING MAINS",
+    "chapter": "4",
+    "part": "Part A: Engineering",
+    "page_range": "4-1 to 4-31"
+  },
+  "sections": [
+    {
+      "id": "s4_1",
+      "search_level": "primary",
+      "title": "GENERAL CONSIDERATIONS",
+      "page": "4-1",
+      "page_range": "4-1 to 4-3",
+      "description": "This foundational section establishes the fundamental principles and requirements for sewage pumping station design. Pumping stations are essential infrastructure components required when sewage from low-lying development areas cannot be drained by gravity to existing sewerage infrastructure, or where development areas are too remote to be linked by gravity means. The section addresses critical location and configuration criteria that determine pumping station effectiveness and longevity. Key considerations include comprehensive area studies to ensure adequate drainage coverage, accommodation of future development growth, and aesthetic integration with surrounding areas. Flood protection emerges as a paramount concern, with specific requirements for stations to remain operational during 1-in-100-year flood events. The section emphasizes proper elevation planning for wet well walls, valve chambers, and electrical equipment to prevent inundation-related failures. Structural requirements include mandatory dual wet wells for operational continuity and circular construction for economical building and maintenance access. Environmental and safety protection measures are extensively covered, including safety railings, guards around mechanical equipment, proper staircase design, emergency communication systems, fire protection, and explosion-proof electrical installations. The section establishes design criteria for suction and discharge water levels, power source selection requirements, and the critical relationship between static lift calculations and hydraulic grade line management to ensure reliable sewage conveyance to treatment facilities or outfalls.",
+      "keywords": [
+        "sewage pumping stations",
+        "pump station location",
+        "flood protection",
+        "wet well design",
+        "safety requirements",
+        "electrical systems",
+        "hydraulic design",
+        "infrastructure planning",
+        "gravity sewerage",
+        "environmental protection"
+      ],
+      "subsections": [
+        "ss4_1_1",
+        "ss4_1_2",
+        "ss4_1_3",
+        "ss4_1_4",
+        "ss4_1_5",
+        "ss4_1_6"
+      ],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_2",
+      "search_level": "primary",
+      "title": "SCREEN AND GRIT CHAMBER",
+      "page": "4-3",
+      "page_range": "4-3 to 4-5",
+      "description": "This section addresses the essential preliminary treatment components required in sewage pumping stations to protect pumping equipment and downstream infrastructure. Screening systems are critical for removing floating debris such as plastic bags, sachets, and other solid materials that could damage pump impellers or cause operational failures. The section details both manual and mechanized screening options, with emphasis on travelling mechanized endless screens to eliminate human entry requirements and improve safety. Design specifications include rectangular flow channels with specific dimensional ratios and recommendations for dual screen systems in large pumping stations to provide operational redundancy. Grit removal systems are equally important for preventing wear on pump impellers and erosion damage to pumping mains, particularly RCC pipelines. The section explains why HDPE and PVC pipelines are more resistant to grit erosion but still recommends grit removal as best practice. Multiple grit removal approaches are presented, including independent grit wells with submersible pump systems, vortex separators, and screw classifiers for automated handling. The section provides guidance on grit chamber configuration, operational schedules for grit removal equipment, and filtration systems for processing grit-laden sediments. Treatment and disposal methods for screenings and grit are covered, including segregation procedures, secure containment systems, and integration with municipal solid waste disposal systems. These preliminary treatment processes are essential for maintaining pump station reliability and protecting downstream infrastructure from damage.",
+      "keywords": [
+        "screening systems",
+        "grit removal",
+        "preliminary treatment",
+        "pump protection",
+        "mechanized screens",
+        "vortex separators",
+        "submersible pumps",
+        "debris handling",
+        "infrastructure protection",
+        "operational reliability"
+      ],
+      "subsections": [
+        "ss4_2_1",
+        "ss4_2_2",
+        "ss4_2_3",
+        "ss4_2_4",
+        "ss4_2_5",
+        "ss4_2_6"
+      ],
+      "figures": ["f4_1"],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_3",
+      "search_level": "primary",
+      "title": "MACHINERY ROOM",
+      "page": "4-5",
+      "page_range": "4-5",
+      "description": "This section specifies the design requirements for machinery rooms housing electrical switches, control gear, and automation equipment in sewage pumping stations. The machinery room serves as the nerve center for pump station operations, requiring careful attention to safety, accessibility, and environmental protection. Key design parameters include dedicated use restrictions ensuring no other occupants share the space, proper ventilation with dual entry and exit points for safety, and standard height specifications of 4.5 meters with permanent masonry roof construction. Material selection emphasizes durability and corrosion resistance, with complete prohibition of timber products in construction, fixtures, and furniture due to the corrosive sewage environment. The room houses critical electrical infrastructure including motor starters, control panels, instrumentation interfaces, and automation systems that manage pump operation sequences. Proper environmental isolation protects sensitive electrical equipment from hydrogen sulfide and other corrosive gases generated in sewage handling areas. The section emphasizes the importance of maintaining separation between electrical control areas and sewage-exposed areas to ensure operational reliability and worker safety. Adequate space provision allows for maintenance activities and equipment replacement without operational disruption. The machinery room design directly impacts the reliability and maintainability of the entire pumping station, making proper specification crucial for long-term operational success.",
+      "keywords": [
+        "machinery room",
+        "electrical control",
+        "pump controls",
+        "ventilation",
+        "safety design",
+        "corrosion protection",
+        "automation systems",
+        "control panels",
+        "maintenance access",
+        "equipment housing"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_4",
+      "search_level": "primary",
+      "title": "MEASURES AGAINST ODOUR",
+      "page": "4-5",
+      "page_range": "4-5",
+      "description": "This section addresses odor control strategies for sewage pumping stations to minimize environmental impact and community complaints. Sewage pumping stations can generate offensive odors due to anaerobic decomposition processes and hydrogen sulfide production, particularly during low flow periods when sewage residence time increases. The primary recommendation focuses on natural odor mitigation through strategic landscaping with aromatic plants rather than trees, which provides both aesthetic improvement and natural odor masking without creating maintenance complications or root intrusion problems. Artificial room sprays are mentioned as supplementary options but with specific restrictions against use inside electrical control rooms to prevent potential equipment damage or safety hazards. The section recognizes that odor control is essential for community acceptance of pumping stations, particularly in residential areas where public relations and environmental compatibility are crucial. Proper station design including adequate ventilation, minimized sewage retention times, and strategic placement relative to prevailing winds can significantly reduce odor issues. The approach emphasizes passive, low-maintenance solutions that provide long-term effectiveness without requiring complex mechanical systems or ongoing chemical treatments that could complicate operations and maintenance requirements.",
+      "keywords": [
+        "odor control",
+        "community relations",
+        "aromatic plants",
+        "landscaping",
+        "hydrogen sulfide",
+        "environmental impact",
+        "ventilation",
+        "aesthetic design",
+        "air freshening",
+        "neighborhood compatibility"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_5",
+      "search_level": "primary",
+      "title": "PUMPS",
+      "page": "4-5",
+      "page_range": "4-5 to 4-8",
+      "description": "This comprehensive section covers the selection, design, and application of pumping systems for sewage handling, representing the heart of pumping station functionality. The section traces the historical evolution of sewage pumps from traditional horizontal and vertical axis configurations to modern submersible and immersible pump technologies. Horizontal axis pumps with vertical impeller rotation and vertical axis pumps with horizontal impeller rotation both utilize centrifugal principles but offer different installation and maintenance advantages. Vertical axis systems allow pump installation at lower elevations with motors positioned above maximum flood levels, connected by vertical shafts for operational security. The section extensively covers submersible pump technology, where integral motor-pump units operate completely submerged with water-tight sealing and sewage-based cooling systems. These units require continuous submersion for proper motor cooling and represent the most common modern sewage pumping solution. Recent immersible pump developments using oil sealing around motors eliminate minimum submergence requirements and reduce construction costs significantly. Archimedean screw pumps are presented as alternatives for specific lift station applications, operating at low speeds (20-30 rpm) with open impeller designs suitable for atmospheric discharge conditions. The section emphasizes the critical 80mm minimum ball-passing size requirement for sewage applications to prevent clogging from debris. Pump selection criteria consider suction lift capabilities, maintenance accessibility, efficiency characteristics, and integration with automated control systems for reliable unmanned operation.",
+      "keywords": [
+        "centrifugal pumps",
+        "submersible pumps",
+        "pump selection",
+        "sewage handling",
+        "pump technology",
+        "installation methods",
+        "maintenance access",
+        "motor cooling",
+        "pump efficiency",
+        "automated operation"
+      ],
+      "subsections": ["ss4_5_1", "ss4_5_2", "ss4_5_3", "ss4_5_4", "ss4_5_5"],
+      "figures": ["f4_2", "f4_3", "f4_4"],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_6",
+      "search_level": "primary",
+      "title": "WET WELL",
+      "page": "4-8",
+      "page_range": "4-8 to 4-12",
+      "description": "This critical section establishes comprehensive design criteria for wet wells, which serve as sewage collection and storage chambers in pumping stations. Wet wells must accommodate larger pumping units than submersible installations while ensuring continuous pump priming through proper elevation design. The section emphasizes hazard-free construction using corrosion-resistant materials throughout, with specific prohibitions on junction boxes within wet well areas. Dual well configurations are mandated for operational continuity, with hydraulic interconnection through penstock systems allowing isolated maintenance. Structural requirements include circular reinforced concrete or masonry construction designed to withstand soil water pressure equivalent to ground level conditions, accommodating flood contingencies and station marooning scenarios. Interior surface protection requires specialized linings resistant to hydrogen sulfide and sulfuric acid exposure, with easy cleaning capabilities and light coloration for inspection visibility. Floor slope specifications vary by pump type: hopper-shaped benching with 1:1 slopes for horizontal centrifugal pumps to facilitate solids drainage, versus horizontal floors for submersible installations to enable equipment positioning flexibility. Volume calculations follow the formula V = T × Q/4, where cycle time T should not exceed 6 starts per hour, requiring 10-15 minute pump cycles. The section addresses the challenge of deep excavation in large pumping stations by allowing sewer volume inclusion at 80% capacity as extended wet well storage. Comprehensive design considerations include lighting systems, ventilation requirements (minimum 10 air changes per hour), and integration with automatic control systems for reliable unmanned operation.",
+      "keywords": [
+        "wet well design",
+        "sewage storage",
+        "pump priming",
+        "structural design",
+        "corrosion resistance",
+        "volume calculations",
+        "excavation challenges",
+        "automatic controls",
+        "ventilation systems",
+        "operational reliability"
+      ],
+      "subsections": [
+        "ss4_6_1",
+        "ss4_6_2",
+        "ss4_6_3",
+        "ss4_6_4",
+        "ss4_6_5",
+        "ss4_6_6",
+        "ss4_6_7"
+      ],
+      "figures": ["f4_5"],
+      "tables": ["t4_1"],
+      "formulas": ["f4_1"]
+    },
+    {
+      "id": "s4_7",
+      "search_level": "primary",
+      "title": "PUMP BASICS",
+      "page": "4-13",
+      "page_range": "4-13 to 4-18",
+      "description": "This fundamental section provides comprehensive coverage of centrifugal pump principles essential for sewage pumping system design and operation. The section establishes the relationship between specific speed calculations and impeller design, using the formula ns = 3.65n√Q/H^0.75 to determine pump classifications. Radial flow pumps (specific speeds 40-150) feature narrow, tall impellers for high head applications, while mixed flow pumps (150-350) use broader, shorter impellers combining radial and axial flow characteristics. Axial flow pumps (>350 specific speed) utilize flow parallel to rotation axis and require positive suction heads. The section details power characteristics varying by pump type: radial flow pumps require minimum power at zero flow and should start with closed delivery valves, while axial flow pumps need maximum power at zero flow and require open valve starting. Impeller construction options include open (no shrouds), semi-open (back shroud only), and enclosed (front and back shrouds) designs, with selection based on solids handling requirements and efficiency considerations. Multi-stage pump applications are explained for high head requirements, utilizing multiple impellers to share total head and optimize specific speed ranges. Total head calculations encompass four critical factors: static head differences between suction and discharge levels, velocity head determined by discharge flow rate and pipe sizing, pressure head differences between atmospheric suction and closed conduit delivery conditions, and frictional losses through pipes, valves, and fittings using Hazen Williams formulas. System head curves demonstrate the relationship between flow rates and total head requirements, enabling proper pump selection and operating point determination. Parallel operation principles are covered, showing how multiple pumps combine to meet system demands with consideration for individual pump operating points and efficiency optimization.",
+      "keywords": [
+        "centrifugal pumps",
+        "specific speed",
+        "impeller design",
+        "pump characteristics",
+        "head calculations",
+        "system curves",
+        "pump selection",
+        "parallel operation",
+        "efficiency optimization",
+        "hydraulic design"
+      ],
+      "subsections": [
+        "ss4_7_1",
+        "ss4_7_2",
+        "ss4_7_3",
+        "ss4_7_4",
+        "ss4_7_5",
+        "ss4_7_6"
+      ],
+      "figures": ["f4_6", "f4_7", "f4_8", "f4_9", "f4_10", "f4_11"],
+      "tables": ["t4_2"],
+      "formulas": ["f4_2"]
+    },
+    {
+      "id": "s4_8",
+      "search_level": "primary",
+      "title": "CAVITATION IN PUMPS",
+      "page": "4-19",
+      "page_range": "4-19 to 4-20",
+      "description": "This critical section addresses cavitation phenomena in sewage pumps, a potentially destructive condition that occurs when insufficient suction head leads to vapor bubble formation and collapse within the pump impeller. Cavitation develops when the absolute pressure at the impeller eye falls below the sum of vapor pressure and required net positive suction head (NPSHr). The section establishes the fundamental relationship: NPSHa > NPSHr + Vp, where NPSHa (Net Positive Suction Head available) must exceed the pump's NPSHr (Net Positive Suction Head required) plus vapor pressure to prevent cavitation. NPSHa calculations involve complex interactions of atmospheric pressure, static head variations, velocity head losses, frictional losses through suction piping, and vapor pressure considerations. When NPSHa becomes inadequate, vapor bubbles form in low-pressure areas, then violently collapse as pressure increases through the impeller, causing severe mechanical damage through impact forces and vibrations. The section emphasizes multiple strategies for maintaining adequate NPSHa: minimizing suction lift by placing pumps below liquid levels, reducing velocity head through proper suction pipe sizing, minimizing frictional losses with smooth, short suction lines, and selecting pumps with appropriate NPSHr characteristics for the application. Prevention is crucial because cavitation damage can rapidly destroy pump impellers, create operational instability, reduce pumping efficiency, and cause complete system failure. The section provides practical guidance for sewage pumping stations where submersible installations typically eliminate suction lift concerns, though proper wet well design and water level management remain essential for cavitation prevention.",
+      "keywords": [
+        "cavitation",
+        "NPSH calculations",
+        "vapor pressure",
+        "pump damage",
+        "suction design",
+        "impeller protection",
+        "hydraulic analysis",
+        "pump reliability",
+        "pressure calculations",
+        "operational stability"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_9",
+      "search_level": "primary",
+      "title": "PRIME MOVERS",
+      "page": "4-20",
+      "page_range": "4-20",
+      "description": "This section identifies electrical motors as the standard prime movers for sewage pumping applications, providing the mechanical power required to drive centrifugal pumps in sewage handling systems. Electric motors are universally preferred due to their reliability, efficiency, controllability, and compatibility with automated operation systems essential for unmanned pumping stations. The section references Chapter 5 for detailed motor specifications, selection criteria, protection systems, and electrical infrastructure requirements. Motor selection involves considerations of power requirements, starting methods, enclosure types for corrosive sewage environments, and integration with variable frequency drives for flow control optimization. The electrical drive systems must accommodate the unique challenges of sewage pumping, including variable flow conditions, potential for intermittent operation, and exposure to corrosive atmospheres containing hydrogen sulfide and other aggressive compounds. Proper motor sizing requires careful analysis of pump characteristics, system head curves, and operational duty cycles to ensure adequate power delivery without oversizing that reduces efficiency. Motor protection systems are critical for sewage applications due to potential pump cavitation, dry running conditions, and electrical supply fluctuations that could damage motor windings. The section emphasizes the importance of matching motor characteristics to pump requirements and system operational patterns for optimal performance and longevity.",
+      "keywords": [
+        "electric motors",
+        "prime movers",
+        "motor selection",
+        "electrical drives",
+        "pump drives",
+        "motor protection",
+        "power systems",
+        "automated operation",
+        "motor sizing",
+        "sewage environment"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_10",
+      "search_level": "primary",
+      "title": "SURGING OF PUMP AND WATER HAMMER",
+      "page": "4-20",
+      "page_range": "4-20 to 4-21",
+      "description": "This section addresses critical hydraulic transient phenomena that can cause severe damage to sewage pumping systems, particularly in high head applications where sudden pump shutoffs create dangerous pressure surges. Water hammer occurs when pumps suddenly stop or delivery valves rapidly close, causing sewage in the delivery main to reverse direction and create oscillating pressure waves that can burst pipelines and damage equipment. The section emphasizes that static lifts exceeding 25% of the horizontal pipeline length require detailed surge analysis using specialized software or institutional expertise. Non-return valves serve as primary surge control devices, with dashpot types preferred over plain swing-check valves because they incorporate air cushions to absorb surge forces and prevent violent closure impacts. Comprehensive surge analysis must address multiple critical factors: transient pressures throughout the entire system, cyclic loading effects on force mains that can cause fatigue failures, water column separation possibilities at high points that create secondary surge conditions, pump reverse rotation characteristics during power failures, and shut-off characteristics of all control valves including check valves. The section mandates minimum 1.5 safety factors for all piping system components when designing for maximum water hammer pressures plus static head and cyclic loading effects. Modern protection systems include soft-start starters to minimize starting surges, spring-check or dashpot non-return valves for controlled closure, and customized surge protection devices from specialized equipment vendors. The analysis complexity requires commercial software or expert consultation, with life-cycle cost comparisons determining whether surge protection devices or pipeline strengthening provides more economical solutions.",
+      "keywords": [
+        "water hammer",
+        "surge analysis",
+        "pressure transients",
+        "pipeline protection",
+        "non-return valves",
+        "surge control",
+        "hydraulic design",
+        "system safety",
+        "pressure relief",
+        "transient analysis"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_11",
+      "search_level": "primary",
+      "title": "PIPING AND VALVES",
+      "page": "4-21",
+      "page_range": "4-21",
+      "description": "This section establishes material selection and design criteria for piping and valve systems in sewage pumping stations, emphasizing corrosion resistance and operational reliability in aggressive sewage environments. Piping material preferences prioritize ductile iron and cast iron with specialized protective linings and coatings for long-term durability. Interior lining options include high alumina cement mortar or polyurea coatings to resist hydrogen sulfide attack and chemical degradation, while exterior surfaces require epoxy coating for corrosion protection. Joint specifications mandate O-ring spigot and socket connections for reliable sealing, with flanged joints required for valve installations and equipment connections. RCC pipe alternatives must include high alumina cement or polyurea interior linings plus sacrificial concrete layers of 15-20mm thickness on both interior and exterior surfaces for extended service life. Special considerations for sulfate-rich soil conditions require sulfate-resistant cement in pipe manufacturing to prevent chemical attack on concrete materials. The section specifically prohibits mild steel pipelines due to rapid corrosion in sewage environments that compromises system integrity and creates maintenance burdens. Valve specifications emphasize cast iron body construction with disc materials selected according to user agency requirements and relevant BIS codes for quality assurance. Proper material selection directly impacts system longevity, maintenance requirements, and operational reliability, making these specifications critical for successful pumping station performance over design lifespans typically exceeding 25-30 years.",
+      "keywords": [
+        "piping materials",
+        "valve selection",
+        "corrosion resistance",
+        "ductile iron",
+        "protective linings",
+        "joint design",
+        "material specifications",
+        "sulfate resistance",
+        "system longevity",
+        "maintenance requirements"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_12",
+      "search_level": "primary",
+      "title": "APPURTENANCES",
+      "page": "4-21",
+      "page_range": "4-21 to 4-22",
+      "description": "This section covers essential auxiliary equipment and components required for safe and efficient sewage pumping station operation. Air release and air/vacuum release valves represent critical safety components specifically designed for sewerage services, sized according to manufacturer recommendations and installed as close as possible to pump discharge check valves. These valves prevent air accumulation that could cause pump cavitation or operational instability, with installation in dedicated vaults and venting above ground level for safety. Manual isolation valves between force mains and air release valves provide maintenance capability and system control flexibility. Drain valves enable force main dewatering for maintenance and inspection activities, typically consisting of plug valves installed on tees with drain piping connected to existing sewer manholes or dedicated pumpable manholes. The section emphasizes case-by-case evaluation for additional appurtenances based on specific site conditions and operational requirements. Dry well design must comply with IS: 456 and IS: 3370 standards with special precautions for structural integrity in sewage environments. Automatic pump operation systems utilize programmable logic controllers (PLCs) with float switch inputs generating standard 4-20mA signals for reliable pump sequencing based on sewage levels. Mercury contact sealed float switches provide reliable level detection with programmable logic capable of seasonal adjustment for varying flow conditions including monsoon, normal, and drought periods. Protective equipment integration ensures safe operation through comprehensive monitoring and control systems.",
+      "keywords": [
+        "air release valves",
+        "drain systems",
+        "automatic controls",
+        "float switches",
+        "PLCs",
+        "pump sequencing",
+        "maintenance access",
+        "system safety",
+        "level control",
+        "protective systems"
+      ],
+      "subsections": [
+        "ss4_12_1",
+        "ss4_12_2",
+        "ss4_12_3",
+        "ss4_12_4",
+        "ss4_12_5",
+        "ss4_12_6"
+      ],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_13",
+      "search_level": "primary",
+      "title": "AUXILIARY POWER DEVICES",
+      "page": "4-22",
+      "page_range": "4-22",
+      "description": "This section addresses backup power requirements for sewage pumping stations to ensure operational continuity during electrical supply interruptions. Reliable auxiliary power is essential for sewage pumping stations because interruptions can lead to sewage overflow, environmental contamination, and public health hazards. The section references Chapter 5 for detailed specifications on generator systems, automatic transfer switches, and backup power sizing calculations. Auxiliary power systems must accommodate essential loads including pumps, control systems, instrumentation, lighting, and ventilation systems required for safe operation and maintenance access during power outages. Generator selection considers fuel type, sizing for peak loads, automatic starting capabilities, and parallel operation with utility supplies when power is restored. Automatic transfer systems must provide seamless switching between utility and backup power while protecting equipment from voltage fluctuations and ensuring proper synchronization. The section emphasizes the importance of regular testing and maintenance schedules for backup power systems to guarantee reliability when needed. Fuel storage and delivery systems require proper sizing for extended operation periods, with consideration for emergency fuel supply arrangements during extended outages. Integration with monitoring systems enables remote notification of power failures and generator operation status for prompt response to operational issues.",
+      "keywords": [
+        "backup power",
+        "emergency generators",
+        "automatic transfer",
+        "power outages",
+        "fuel systems",
+        "load analysis",
+        "system reliability",
+        "maintenance schedules",
+        "remote monitoring",
+        "operational continuity"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_14",
+      "search_level": "primary",
+      "title": "ALARM SYSTEMS",
+      "page": "4-22",
+      "page_range": "4-22",
+      "description": "This section establishes alarm system requirements for detecting and responding to critical operational failures in sewage pumping stations. Alarm systems provide essential protection against two primary failure modes: dry running conditions that can destroy pump impellers and motors, and motor overheating that indicates bearing failure, electrical problems, or cooling system malfunctions. Dry running detection utilizes flow meters to monitor pump discharge, automatically shutting down pumps when no flow is detected despite pump operation, preventing catastrophic impeller damage and motor burnout. Motor temperature monitoring employs built-in bimetallic temperature sensors that activate at predetermined set points, providing early warning of bearing wear, electrical insulation breakdown, or cooling system failure. Both detection systems generate standard 4-20mA signals that interface with control panels for immediate pump shutdown and simultaneous alarm activation. Alarm notification includes both audible hooters for immediate operator attention and visual annunciation through appropriately colored flashing lamps that remain activated until manually reset after problem resolution. The section references Chapter 5 for detailed instrumentation specifications and installation requirements. Proper alarm system design enables rapid response to equipment problems, minimizes damage from failure modes, and supports unmanned operation capabilities essential for modern sewage pumping stations. Integration with remote monitoring systems allows off-site notification for prompt maintenance response.",
+      "keywords": [
+        "alarm systems",
+        "dry running protection",
+        "temperature monitoring",
+        "pump protection",
+        "flow meters",
+        "temperature sensors",
+        "emergency shutdown",
+        "visual alarms",
+        "remote monitoring",
+        "equipment protection"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_15",
+      "search_level": "primary",
+      "title": "FLOW MEASUREMENT",
+      "page": "4-23",
+      "page_range": "4-23",
+      "description": "This section covers flow measurement technologies essential for sewage pumping station monitoring, control, and performance optimization. Magnetic flow meters utilize electromagnetic induction principles where induced voltage in electrically conductive sewage flowing through magnetic fields correlates directly with velocity, making them ideal for various sewage applications including raw sewage, settled sewage, primary sludge, return activated sludge, waste activated sludge, and treated sewage. These non-invasive devices install directly in pipelines without flow obstruction, providing accurate measurements across wide flow ranges with minimal maintenance requirements. Initial calibration ensures measurement accuracy, with standard 4-20mA output signals integrating seamlessly with central monitoring systems for data logging and control applications. Ultrasonic flow meters offer alternative measurement technology using ultrasonic impulses transmitted across pipe surfaces, with flow velocity calculations based on time-of-flight measurements as impulses travel through moving sewage. The deflection angle and transit time correlate with flow velocity, which combined with pipe diameter provides accurate flow rate calculations. Like magnetic meters, ultrasonic devices are non-invasive and suitable for all sewage pipeline applications with proper calibration. Both technologies provide reliable flow data essential for pump performance monitoring, system optimization, energy management, and regulatory compliance reporting. Integration with SCADA systems enables real-time flow monitoring, trend analysis, and automated control responses based on flow conditions.",
+      "keywords": [
+        "flow measurement",
+        "magnetic flow meters",
+        "ultrasonic meters",
+        "pump monitoring",
+        "SCADA systems",
+        "calibration",
+        "non-invasive measurement",
+        "velocity measurement",
+        "control integration",
+        "performance optimization"
+      ],
+      "subsections": ["ss4_15_1", "ss4_15_2"],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_16",
+      "search_level": "primary",
+      "title": "CORROSION PREVENTION AND CONTROL IN PUMP SETS",
+      "page": "4-23",
+      "page_range": "4-23",
+      "description": "This section addresses corrosion control strategies specifically for pump sets and associated piping systems in sewage pumping stations. The section establishes that flowing sewage in properly designed systems generally does not cause corrosion problems, particularly in ductile iron and cast iron piping materials that resist sulfide attack common in sewage environments. However, mild steel components are completely prohibited due to immediate corrosion susceptibility that compromises system integrity and creates ongoing maintenance problems. Stainless steel fasteners are mandated for all applications to prevent galvanic corrosion and ensure long-term structural reliability in corrosive sewage atmospheres. The section emphasizes material selection as the primary corrosion prevention strategy, with proper specification of pump components, piping materials, and ancillary equipment using corrosion-resistant materials throughout the system. Protective measures include proper ventilation to minimize hydrogen sulfide accumulation, regular inspection schedules for early corrosion detection, and maintenance procedures that preserve protective coatings and surface treatments. The flowing nature of sewage in pumping mains reduces corrosion risk compared to stagnant conditions, but proper velocity maintenance and system design remain important for corrosion prevention. Integration with overall facility corrosion management programs ensures comprehensive protection extending beyond individual pump components to include electrical systems, structural elements, and instrumentation that could be affected by corrosive sewage atmospheres.",
+      "keywords": [
+        "corrosion control",
+        "material selection",
+        "stainless steel",
+        "pump protection",
+        "hydrogen sulfide",
+        "protective coatings",
+        "maintenance procedures",
+        "system integrity",
+        "material compatibility",
+        "corrosion prevention"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_17",
+      "search_level": "primary",
+      "title": "REHABILITATION / RECONSTRUCTION OF PUMPING STATION",
+      "page": "4-23",
+      "page_range": "4-23 to 4-24",
+      "description": "This section provides comprehensive guidance for addressing pumping station performance deficiencies through rehabilitation or reconstruction approaches. Rehabilitation needs arise from multiple scenarios: sewage flow increases exceeding existing pump capacity, aging equipment requiring replacement, or structural deterioration compromising operational integrity. When flows marginally exceed capacity, variable frequency drives can increase pump speeds temporarily, but permanent solutions require capacity expansion or operational modifications. Diesel pump installations provide temporary emergency capacity up to approximately 10% additional flow without exceeding delivery main pressure limits that could cause pipeline failure. The section emphasizes operational optimization as an alternative to capacity expansion, recommending uniform pumping schedules instead of peak hour operation to utilize off-peak and night-time periods effectively. This approach leverages existing sewer system volume as natural storage buffer, allowing morning peak flows to be processed over extended periods until noon, maximizing existing infrastructure utilization. Structural rehabilitation prioritizes safety through independent electrical control room construction and equipment relocation before addressing wet well integrity issues. Gunite application on exterior wall surfaces provides effective leak repair for both inward and outward leakage control. Bottom slab integrity assessment presents unique challenges, with underpinning techniques applicable for wet-wells without submersible pumps, while installations with existing pumps may require parallel wet-well construction and equipment transfer for comprehensive rehabilitation. The section emphasizes systematic approaches that maintain operational continuity while addressing underlying infrastructure problems.",
+      "keywords": [
+        "pump station rehabilitation",
+        "capacity expansion",
+        "structural repair",
+        "operational optimization",
+        "equipment upgrade",
+        "flow management",
+        "infrastructure renewal",
+        "system modernization",
+        "performance improvement",
+        "maintenance strategies"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_18",
+      "search_level": "primary",
+      "title": "LIFT STATIONS",
+      "page": "4-24",
+      "page_range": "4-24 to 4-25",
+      "description": "This section addresses lift station applications for overcoming challenging site conditions where conventional deep sewer construction becomes impractical or economically prohibitive. High water table and rocky terrain conditions create significant excavation challenges when depths exceed 3 meters, making traditional gravity sewer installation difficult and wet-well construction problematic due to groundwater infiltration and rock excavation costs. Intermediate lift stations provide effective solutions by utilizing 'on-line' submersible pump installations strategically positioned in gravity sewer networks to maintain shallow burial depths throughout the system. The design approach involves sinking wet-wells at road shoulders or acquired plots beyond shoulder areas, diverting deeper incoming sewers to these collection points where submersible pumps lift sewage for discharge to subsequent shallow sewer sections. Multiple lift stations can be installed along sewer routes as topographic conditions require, maintaining manageable excavation depths and construction costs while preserving system hydraulic capacity. These installations require dedicated electrical feeders for reliable operation, as standby diesel systems are typically impractical in roadside locations due to access limitations and security concerns. Lift stations enable sewer network development in challenging terrain conditions where deep excavation would be prohibitively expensive or technically infeasible. The section emphasizes simplified designs optimized for unmanned operation and minimal maintenance requirements, with robust submersible equipment capable of reliable long-term service in remote locations.",
+      "keywords": [
+        "lift stations",
+        "intermediate pumping",
+        "shallow excavation",
+        "high water table",
+        "rocky terrain",
+        "on-line pumping",
+        "submersible systems",
+        "sewer network",
+        "construction challenges",
+        "cost optimization"
+      ],
+      "subsections": [],
+      "figures": ["f4_12"],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_19",
+      "search_level": "primary",
+      "title": "INSTALLATION OF PUMPS",
+      "page": "4-24",
+      "page_range": "4-24 to 4-27",
+      "description": "This section provides detailed procedures for proper pump installation, emphasizing the critical importance of correct installation practices for long-term reliability and performance. Installation complexity varies significantly between horizontal and vertical pump configurations, with horizontal units typically supplied as complete assembled packages while vertical pumps require field assembly following manufacturer specifications. The systematic five-stage installation process ensures proper equipment mounting and alignment: foundation preparation and anchor bolt installation, pump mounting on leveling wedges for adjustment capability, precise leveling using appropriate instruments, grouting to create permanent rigid support, and final alignment verification for coupling connections. Foundation design must accommodate both static and dynamic loads, including constructional loads, three times total pump weight, two times motor weight, water column weight, and half the weight of unsupported connected piping. Soil bearing capacity analysis ensures adequate support for combined foundation and equipment loads throughout the operational lifespan. Steel structure mounting requires pump placement near main structural members with corrosion allowances in structural sizing. Vertical pump installations utilize machined curb rings or sole plates to ensure proper alignment and load distribution. Special considerations for submersible pumps include water filling for wet-type motors with proper plugging after filling. Alignment verification must account for both parallelism using feeler gauges and coaxiality using straight edges or dial gauges, with periodic rechecking after piping connection and during operational service to maintain optimal performance.",
+      "keywords": [
+        "pump installation",
+        "foundation design",
+        "alignment procedures",
+        "mounting systems",
+        "load calculations",
+        "installation sequence",
+        "quality control",
+        "equipment alignment",
+        "foundation loads",
+        "installation practices"
+      ],
+      "subsections": [],
+      "figures": ["f4_13", "f4_14"],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "s4_20",
+      "search_level": "primary",
+      "title": "PUMPING MAINS AND DESIGN APPROACH",
+      "page": "4-27",
+      "page_range": "4-27 to 4-30",
+      "description": "This comprehensive section establishes design methodology for sewage pumping mains, distinguishing sewage applications from conventional water pumping main economics due to highly variable flow conditions throughout daily operating cycles. Unlike water systems with relatively constant flows, sewage pumping mains must accommodate extreme variations including low flows during night hours, average flows during normal periods, and peak flows during morning and evening demand periods. This variability prevents application of traditional economical diameter calculations that optimize pipeline costs against energy costs over design lifespans. The section mandates Hazen Williams formula usage for friction loss calculations, with additional accounting for fitting losses using standardized factors for various pipe components including bends, valves, contractions, and transitions. Pump power calculations utilize the formula kW = Q×H/100.5/η, where discharge (Q), total head (H), and efficiency (η) determine brake horsepower requirements, with additional motor efficiency factors for actual power consumption. Velocity considerations become critical for sewage applications, with USEPA recommendations of 0.6-2.4 m/s for normal conditions and 1.8-2.7 m/s for shorter mains with low lift requirements. Maximum velocity limits of 3.0 m/s prevent excessive energy losses, while minimum velocities of 1.0 m/s ensure grit transport and prevent sedimentation that reduces pipe capacity. The section emphasizes judicious diameter selection balancing hydraulic performance against construction costs, with recognition that sewage systems require different optimization approaches than water supply systems due to inherent flow variability and solids transport requirements.",
+      "keywords": [
+        "pumping main design",
+        "Hazen Williams",
+        "velocity criteria",
+        "pipe sizing",
+        "hydraulic analysis",
+        "pump power",
+        "flow variations",
+        "pressure losses",
+        "system optimization",
+        "design methodology"
+      ],
+      "subsections": ["ss4_20_1", "ss4_20_2", "ss4_20_3", "ss4_20_4"],
+      "figures": ["f4_15", "f4_16"],
+      "tables": ["t4_3"],
+      "formulas": ["f4_3"]
+    },
+    {
+      "id": "s4_21",
+      "search_level": "primary",
+      "title": "ANTI VORTEX",
+      "page": "4-31",
+      "page_range": "4-31",
+      "description": "This section addresses vortex formation phenomena in sewage pumping systems and prevention methods to maintain pumping efficiency and reduce operational problems. Vortex formation occurs when sewage is drawn into pump suction inlets, potentially entraining air that creates air-sewage mixtures in the pumping system. While air entrainment can provide beneficial oxygen addition to sewage, vortex formation creates operational problems through turbulence-induced gas stripping that can release dissolved sulfides and create offensive odors at discharge points. The section explains that vortex formation affects both vertically downward and upward suction configurations, with air entrainment reducing effective pumping capacity and creating hydraulic instability. Anti-vortex attachments become essential for maintaining stable pump operation and preventing gas stripping problems that could affect downstream processes or create community complaints. The simplest anti-vortex solution involves circular orifice plates with sufficient annular width installed at suction pipe inlets to break up vortex formation patterns. These devices disrupt the rotational flow patterns that create vortex cores while maintaining adequate flow area for pump suction requirements. Alternative anti-vortex designs are commercially available from equipment suppliers, offering various configurations optimized for specific suction arrangements and flow conditions. Proper anti-vortex design eliminates air entrainment while preserving pump performance, reducing maintenance requirements, and improving overall system reliability through stable hydraulic conditions.",
+      "keywords": [
+        "vortex prevention",
+        "air entrainment",
+        "pump suction",
+        "anti-vortex devices",
+        "hydraulic stability",
+        "gas stripping",
+        "pump efficiency",
+        "suction design",
+        "operational reliability",
+        "turbulence control"
+      ],
+      "subsections": [],
+      "figures": ["f4_17"],
+      "tables": [],
+      "formulas": []
+    }
+  ],
+  "subsections": [
+    {
+      "id": "ss4_1_1",
+      "search_level": "secondary",
+      "title": "Design Flow",
+      "page": "4-1",
+      "page_range": "4-1",
+      "description": "References Chapter 3 of the manual for comprehensive design flow calculation methodologies applicable to sewage pumping station sizing. Design flow determination is fundamental to proper pump selection, wet well sizing, and overall station capacity planning. The calculations must account for current and future sewage generation rates, peak flow factors, infiltration allowances, and growth projections over the design period typically spanning 20-30 years.",
+      "keywords": [
+        "design flow",
+        "flow calculations",
+        "pump sizing",
+        "capacity planning",
+        "peak factors",
+        "growth projections"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "ss4_1_2",
+      "search_level": "secondary",
+      "title": "Location and Configuration",
+      "page": "4-1",
+      "page_range": "4-1 to 4-2",
+      "description": "Establishes comprehensive site selection criteria for sewage pumping stations emphasizing drainage adequacy, future development accommodation, and flood protection. Critical considerations include topographical analysis, development trends, infrastructure proximity, station type and size requirements, operational access for maintenance, environmental impact minimization including odors and noise, utility availability, and flood vulnerability assessment. The section mandates protection against 1-in-100-year flood events with proper elevation planning for wet wells, valve chambers, and electrical equipment. Site preparation requirements include proper drainage systems and standby power connections to ensure operational continuity during extreme weather events.",
+      "keywords": [
+        "site selection",
+        "flood protection",
+        "topographical analysis",
+        "development planning",
+        "environmental impact",
+        "maintenance access"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "ss4_1_3",
+      "search_level": "secondary",
+      "title": "Measures for Safety and Environment Protection",
+      "page": "4-2",
+      "page_range": "4-2 to 4-3",
+      "description": "Comprehensive safety and environmental protection requirements for sewage pumping station design and operation. Safety measures include safety railings around openings and level differences, guards around mechanical equipment with moving parts, staircase provision over ladders with non-slip treads, telephone systems for emergency communication, fire extinguishers and first-aid equipment, color-coded piping systems, explosion-proof electrical systems in hazardous areas, potable water and sanitation facilities, hoisting equipment for heavy components, perimeter fencing, landscaping for aesthetic integration, and adequate lighting throughout facilities. Environmental protection focuses on preventing gas leakage between wet and dry wells, proper electrical grounding and insulation, and integration with surrounding residential areas through appropriate design and landscaping.",
+      "keywords": [
+        "safety requirements",
+        "environmental protection",
+        "emergency equipment",
+        "explosion-proof systems",
+        "landscaping",
+        "community integration"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "ss4_1_4",
+      "search_level": "secondary",
+      "title": "Design Suction Water Level",
+      "page": "4-3",
+      "page_range": "4-3",
+      "description": "Specifies suction elevation design criteria recommending placement 50-100cm below incoming sewer invert to facilitate air passage through upstream sewer reaches and prevent sediment accumulation problems. Proper suction level design prevents sewer choking due to stagnant conditions while maintaining adequate submergence for pump operation. The elevation differential ensures continuous air movement through the sewer system and reduces maintenance requirements for upstream sewer cleaning.",
+      "keywords": [
+        "suction level",
+        "air passage",
+        "sediment control",
+        "sewer design",
+        "maintenance prevention",
+        "hydraulic design"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "ss4_1_5",
+      "search_level": "secondary",
+      "title": "Design Discharge Level",
+      "page": "4-3",
+      "page_range": "4-3",
+      "description": "Establishes discharge elevation requirements based on receiving structure water surface elevation, friction losses, and free-fall allowances at receiving chambers. The design must ensure hydraulic grade line clearance above ground level along the entire pumping main route, typically requiring 1 meter minimum clearance above highest ground level or pipe crown. Goose-neck discharge configurations may be necessary to raise hydraulic grade lines sufficiently for proper system hydraulics and prevent vacuum conditions that could damage pipelines.",
+      "keywords": [
+        "discharge level",
+        "hydraulic grade line",
+        "friction losses",
+        "system hydraulics",
+        "pipeline design",
+        "pressure management"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    },
+    {
+      "id": "ss4_1_6",
+      "search_level": "secondary",
+      "title": "Selection of Power Source",
+      "page": "4-3",
+      "page_range": "4-3",
+      "description": "Specifies electrical power supply requirements prioritizing dedicated feeders from nearby substations for reliable pump station operation. Large pumping stations require dual independent feeders from separate substations for redundancy and operational security. Small stations handling less than 1 MLD may utilize nearby power cable connections, but dedicated supply arrangements ensure more reliable service and better voltage regulation for consistent pump performance.",
+      "keywords": [
+        "power supply",
+        "electrical feeders",
+        "redundancy",
+        "voltage regulation",
+        "operational reliability",
+        "substation connections"
+      ],
+      "subsections": [],
+      "figures": [],
+      "tables": [],
+      "formulas": []
+    }
+  ],
+  "figures": [
+    {
+      "id": "f4_1",
+      "search_level": "detail",
+      "title": "Typical Hand operated Screen Facility at Shallow Sewers in Pumping Stations",
+      "page": "4-4",
+      "description": "Detailed illustration of a manual screening system designed for shallow sewer applications in sewage pumping stations. The system features two individual screens suspended from a common wire rope and pulley mechanism lined with Teflon to minimize friction and eliminate lubrication requirements. When one screen operates in the sewage flow, the other remains in raised position for cleaning and maintenance. The design includes L-shaped collection trays with perforated bottoms that capture screenings when raised, allowing manual cleaning with rakes and direct disposal into ground-level collection trolleys. This system provides reliable screening for smaller pumping stations where mechanized equipment may not be cost-effective, while maintaining safety through elimination of personnel entry into wet well areas."
+    },
+    {
+      "id": "f4_2",
+      "search_level": "detail",
+      "title": "Arrangement of internals in a submersible pump set",
+      "page": "4-6",
+      "description": "Comprehensive sectional view showing internal components of a submersible sewage pump including dry submersible motor with squirrel cage design, temperature switches for winding protection, sealed bearings for reliability, closed oil chamber for mechanical seal lubrication, and self-locking clamp system for pump delivery connection. The illustration demonstrates the integrated motor-pump configuration that operates completely submerged in sewage with water-tight sealing protecting motor components while utilizing surrounding sewage for cooling. Key features include totally sealed cable connections, temperature monitoring systems, and robust bearing arrangements designed for continuous operation in corrosive sewage environments."
+    },
+    {
+      "id": "f4_3",
+      "search_level": "detail",
+      "title": "Typical dry-well and wet-well installations",
+      "page": "4-7",
+      "description": "Four different pumping station configurations showing horizontal pumps in dry pits, vertical pumps in dry pits, vertical pumps in wet pits, and submersible pumps in wet pits. Each configuration illustrates the relationship between pump placement, motor location, suction and discharge piping arrangements, and wet well design. The diagrams demonstrate how different pump types require specific installation approaches to ensure proper operation, maintenance access, and protection from sewage environment exposure."
+    },
+    {
+      "id": "f4_4",
+      "search_level": "detail",
+      "title": "Archimedean screw pump",
+      "page": "4-7",
+      "description": "Photographs showing Archimedean screw pump installation at Chennai's Koyambedu STP with open impeller screw mechanism that lifts sewage along the rotating screw surface and discharges at the top. The system operates at 20-30 rpm with motor mounted at the top connected through inclined gearbox to drive the impeller axially. This pump type eliminates piping and valves while providing reliable low-speed operation ideal for lift stations with atmospheric discharge conditions, though efficiency is limited to approximately 25% compared to centrifugal alternatives."
+    },
+    {
+      "id": "f4_5",
+      "search_level": "detail",
+      "title": "Typical arrangements of a submersible pump set wet well",
+      "page": "4-12",
+      "description": "Detailed engineering drawings showing both sectional elevation and plan views of a submersible pump wet well installation. The design ensures pump submergence at all operating levels while providing adequate wet well volume between sewer invert and pump top. Key features include flush bottom discharge pipe, inlet chamber, manual screen, power cable routing, ventilation systems, and platform access arrangements. The drawing emphasizes that wet well volume can be supplemented by sewer storage capacity calculated at 0.8 of diameter with backwater curve analysis for large installations."
+    },
+    {
+      "id": "f4_6",
+      "search_level": "detail",
+      "title": "System head curve for a pumping system",
+      "page": "4-16",
+      "description": "Graph illustrating the relationship between system head and flow rate showing static head component and variable friction losses (Hf + V²/2g). The curve demonstrates how total head increases with flow rate due to velocity head and friction losses while static head remains constant. This fundamental relationship guides pump selection by showing system resistance characteristics that must be matched with pump performance curves."
+    },
+    {
+      "id": "f4_7",
+      "search_level": "detail",
+      "title": "System head curves for LWL & HWL in suction sump",
+      "page": "4-16",
+      "description": "Parallel system head curves showing how static head variations between low water level (LWL) and high water level (HWL) in suction sumps create different system resistance characteristics. The vertical separation between curves represents the difference in static lift, while the parabolic portions remain parallel since friction losses depend only on flow rate and pipe characteristics, not static head variations."
+    },
+    {
+      "id": "f4_8",
+      "search_level": "detail",
+      "title": "System head curves with change in pipe sizes",
+      "page": "4-17",
+      "description": "Comparison of system head curves for different pipe diameters showing how smaller pipes create steeper parabolic curves due to higher friction losses while maintaining the same static head component. The graph demonstrates the economic trade-off between pipe cost and pumping energy costs, with smaller pipes reducing initial costs but increasing operating expenses through higher friction losses."
+    },
+    {
+      "id": "f4_9",
+      "search_level": "detail",
+      "title": "Change in operating point by operation of delivery valve",
+      "page": "4-17",
+      "description": "Pump characteristic curves showing how throttling the delivery valve changes the system head curve and moves the operating point to higher head and lower discharge conditions. This demonstrates pump control through valve operation and illustrates why proper valve selection and control strategies are essential for efficient pumping system operation."
+    },
+    {
+      "id": "f4_10",
+      "search_level": "detail",
+      "title": "Operation of pumps in parallel",
+      "page": "4-18",
+      "description": "Combined characteristic curves for parallel pump operation showing how individual pump curves combine horizontally to create system performance with multiple pumps. The diagram includes a table showing flow distribution among one, two, and three pump operations, demonstrating that parallel operation provides less than proportional flow increase due to increased system head at the combined operating point."
+    },
+    {
+      "id": "f4_11",
+      "search_level": "detail",
+      "title": "Stable and unstable characteristics of centrifugal pumps",
+      "page": "4-19",
+      "description": "Comparison of stable pump curves where shut-off head represents maximum head versus unstable curves where maximum head occurs at intermediate flow rates. Unstable characteristics cause operational problems including flow hunting, vibrations, and performance instability, particularly dangerous in parallel pump operations where one unstable pump affects entire system performance."
+    },
+    {
+      "id": "f4_12",
+      "search_level": "detail",
+      "title": "Illustrative drawing of lift stations",
+      "page": "4-25",
+      "description": "Comprehensive engineering drawing showing lift station design for intermediate sewage pumping in challenging terrain conditions. The design includes wet well construction finished as bowl for grit collection, submersible pump installation, connection to incoming and outgoing sewers, and surface-level control systems. These installations enable sewer network development in high water table or rocky terrain conditions where deep excavation would be prohibitively expensive, maintaining shallow burial depths throughout the system."
+    },
+    {
+      "id": "f4_13",
+      "search_level": "detail",
+      "title": "Typical foundation for a pump",
+      "page": "4-26",
+      "description": "Detailed foundation design showing baseplate installation with grout space allowance, leveling wedges or shims for initial pump positioning, dam construction for grout retention, pipe sleeves for utility connections, and washer and lug arrangements for anchor bolt connections. The foundation must be substantial enough to absorb vibrations and provide permanent rigid support throughout the operational lifespan."
+    },
+    {
+      "id": "f4_14",
+      "search_level": "detail",
+      "title": "Foundation for vertical pumps",
+      "page": "4-26",
+      "description": "Specialized foundation arrangements for vertical pump installations including curb ring and sole plate configurations for above-ground discharge applications and grounding details for vertical pump sole plates. These foundations must accommodate the unique loading characteristics of vertical pumps including water column weight, unsupported piping loads, and precise alignment requirements for proper shaft coupling connections."
+    },
+    {
+      "id": "f4_15",
+      "search_level": "detail",
+      "title": "Illustration of pumping main hydraulics on serial pumping mains",
+      "page": "4-29",
+      "description": "Flow diagram showing serial pumping main configuration with multiple pump stations (A, B, C, D) and incremental flow additions at each point. The diagram includes design flow conditions table showing low flow, average flow, and peak flow values for each reach (A-B, B-C, C1-C, C-D), demonstrating how flows accumulate through the system and influence pipe sizing decisions for each segment of the pumping main network."
+    },
+    {
+      "id": "f4_16",
+      "search_level": "detail",
+      "title": "Illustrative hydraulics of relay pumping mains in Figure 4.15",
+      "page": "4-30",
+      "description": "Hydraulic profile showing ground level, hydraulic grade line, and delivery elevations for each pump station in the serial pumping system. The diagram demonstrates how hydraulic grade line must be maintained at least 1.5 meters above ground level and how delivery levels for each pump station (A, B, C1) correspond to hydraulic elevations at downstream points (B, C, D). This ensures proper system hydraulics while accommodating topographic variations and friction losses through the pumping main network."
+    },
+    {
+      "id": "f4_17",
+      "search_level": "detail",
+      "title": "Typical anti vortex plate",
+      "page": "4-31",
+      "description": "Technical drawings showing anti-vortex plate configurations for both upward and downward suction pipe arrangements. The 3/4 view and top view illustrations detail trashtrack positioning, anti-vortex plate installation, normal water levels, and reinforced concrete base construction. The circular orifice plate design with sufficient annular width breaks up vortex formation patterns while maintaining adequate flow area, preventing air entrainment that could reduce pumping efficiency and create operational problems."
+    }
+  ],
+  "tables": [
+    {
+      "id": "t4_1",
+      "search_level": "detail",
+      "title": "Illustration of wet well volume in sewer systems",
+      "page": "4-10",
+      "description": "Comprehensive calculation example demonstrating wet well volume requirements for a pumping station with 42 cubic meters per minute peak flow capacity. The table shows volume calculations using the formula V = T × Q/4 with 15-minute pump cycles, resulting in 158 cubic meters required volume. With 2-meter depth limitation below sewer invert, the calculation determines 79 square meters area requirement and corresponding 10-meter diameter wet well. Additional calculations include submersible pump submergence requirements adding 1.5 meters depth for pump height and floor clearance, creating total 3.5-meter depth requirement below sewer invert."
+    },
+    {
+      "id": "t4_2",
+      "search_level": "detail",
+      "title": "Friction factor for fittings in pumping mains",
+      "page": "4-16",
+      "description": "Comprehensive reference table providing friction loss factors for various pipe fittings and appurtenances commonly found in sewage pumping mains. Values range from 0.3 for tee connections in straight pipe to 10.0 for globe valves, with intermediate values for elbows (0.5-1.5 depending on angle), gate valves (0.4), swing checks (2.5), and venturi meters (0.3). These factors multiply velocity head (V²/2g) to calculate additional head losses beyond pipe friction, essential for accurate total head calculations in pump system design."
+    },
+    {
+      "id": "t4_3",
+      "search_level": "detail",
+      "title": "Efficiencies of pumps to be adopted for design purposes",
+      "page": "4-27",
+      "description": "Design efficiency values for different sewage pump configurations used in power requirement calculations. Horizontal foot-mounted centrifugal pumps achieve 85% efficiency, vertical shaft centrifugal pumps reach 80%, submersible pumps operate at 65%, and positive displacement pumps achieve 40% efficiency. These values provide standardized assumptions for preliminary design calculations, though actual performance may vary by manufacturer and specific operating conditions requiring verification against manufacturer performance curves during final design phases."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "f4_1",
+      "search_level": "detail",
+      "name": "Wet Well Volume Calculation",
+      "formula": "V = T × Q/4",
+      "page": "4-10",
+      "description": "Formula for calculating effective wet well volume based on pump cycle time and pumping rate to prevent excessive pump starts that reduce motor life and create operational instability. The denominator value of 4 corresponds to 15-minute pump cycles to limit starts to 6 per hour maximum.",
+      "variables": {
+        "V": "Effective volume of wet well in cubic meters",
+        "T": "Time for one pump cycle in minutes (typically 10-15 minutes)",
+        "Q": "Pumping rate in cubic meters per minute"
+      }
+    },
+    {
+      "id": "f4_2",
+      "search_level": "detail",
+      "name": "Specific Speed Calculation",
+      "formula": "ns = 3.65n√Q/H^0.75",
+      "page": "4-13",
+      "description": "Formula for calculating pump specific speed, which determines impeller design characteristics and classification into radial flow (40-150), mixed flow (150-350), or axial flow (>350) categories. Specific speed influences pump performance characteristics, efficiency, and suction capabilities.",
+      "variables": {
+        "ns": "Specific speed of the pump",
+        "n": "Speed of the pump in rpm",
+        "Q": "Flow rate in cubic meters per second",
+        "H": "Head of the pump in meters"
+      }
+    },
+    {
+      "id": "f4_3",
+      "search_level": "detail",
+      "name": "Pump Power Calculation",
+      "formula": "kW required = Q×H/100.5/η",
+      "page": "4-28",
+      "description": "Formula for calculating brake horsepower requirements for sewage pumps based on discharge rate, total head, and pump efficiency. Actual power requirements must include motor efficiency factors (typically 0.9-0.95) for complete electrical load calculations.",
+      "variables": {
+        "Q": "Discharge in litres per second",
+        "H": "Total head to be overcome in meters",
+        "η": "Efficiency of the pump (decimal fraction)"
+      }
+    }
+  ]
+}
